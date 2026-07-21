@@ -1,0 +1,48 @@
+#-----------------------------------------------------------
+# Vivado v2025.2 (64-bit)
+# SW Build 6299465 on Fri Nov 14 19:35:11 GMT 2025
+# IP Build 6300035 on Fri Nov 14 10:48:45 MST 2025
+# SharedData Build 6298862 on Thu Nov 13 04:50:51 MST 2025
+# Start of session at: Mon Mar  2 10:50:58 2026
+# Process ID         : 13584
+# Current directory  : C:/D12/MasterXSA
+# Command line       : vivado.exe -gui_launcher_event rodinguilauncherevent32900 C:\D12\MasterXSA\MasterXSA.xpr
+# Log file           : C:/D12/MasterXSA/vivado.log
+# Journal file       : C:/D12/MasterXSA\vivado.jou
+# Running On         : schoolLaptop
+# Platform           : Windows Server 2016 or Windows 10
+# Operating System   : 26200
+# Processor Detail   : AMD Ryzen 7 5700U with Radeon Graphics         
+# CPU Frequency      : 1797 MHz
+# CPU Physical cores : 8
+# CPU Logical cores  : 16
+# Host memory        : 20813 MB
+# Swap memory        : 4026 MB
+# Total Virtual      : 24839 MB
+# Available Virtual  : 8475 MB
+#-----------------------------------------------------------
+start_gui
+open_project C:/D12/MasterXSA/MasterXSA.xpr
+report_ip_status -name ip_status 
+upgrade_ip [get_ips  {Coraz7_axi_quad_spi_0_0 Coraz7_smartconnect_0_0 Coraz7_blk_mem_gen_0_0 Coraz7_axi_quad_spi_0_1 Coraz7_axi_vip_0_0 Coraz7_processing_system7_0_0}] -log ip_upgrade.log
+export_ip_user_files -of_objects [get_ips {Coraz7_axi_quad_spi_0_0 Coraz7_smartconnect_0_0 Coraz7_blk_mem_gen_0_0 Coraz7_axi_quad_spi_0_1 Coraz7_axi_vip_0_0 Coraz7_processing_system7_0_0}] -no_script -sync -force -quiet
+generate_target all [get_files  C:/D12/MasterXSA/MasterXSA.srcs/sources_1/bd/Coraz7/Coraz7.bd]
+export_ip_user_files -of_objects [get_files C:/D12/MasterXSA/MasterXSA.srcs/sources_1/bd/Coraz7/Coraz7.bd] -no_script -sync -force -quiet
+export_simulation -lib_map_path [list {modelsim=C:/D12/MasterXSA/MasterXSA.cache/compile_simlib/modelsim} {questa=C:/D12/MasterXSA/MasterXSA.cache/compile_simlib/questa} {riviera=C:/D12/MasterXSA/MasterXSA.cache/compile_simlib/riviera} {activehdl=C:/D12/MasterXSA/MasterXSA.cache/compile_simlib/activehdl}] -of_objects [get_files C:/D12/MasterXSA/MasterXSA.srcs/sources_1/bd/Coraz7/Coraz7.bd] -directory C:/D12/MasterXSA/MasterXSA.ip_user_files/sim_scripts -ip_user_files_dir C:/D12/MasterXSA/MasterXSA.ip_user_files -ipstatic_source_dir C:/D12/MasterXSA/MasterXSA.ip_user_files/ipstatic -use_ip_compiled_libs -force -quiet
+launch_simulation
+close_bd_design [get_bd_designs Coraz7]
+report_ip_status -name ip_status 
+launch_simulation
+open_bd_design {C:/D12/MasterXSA/MasterXSA.srcs/sources_1/bd/Coraz7/Coraz7.bd}
+open_example_project -force -dir C:/D12 [get_ips  Coraz7_axi_vip_0_0]
+launch_simulation
+launch_simulation
+open_wave_config C:/D12/MasterXSA/tb_Coraz7_behav.wcfg
+source tb_Coraz7.tcl
+run 1000 ns
+run 1000 ns
+run 10000 ns
+run 10000 ns
+run 10000 ns
+run 10000 ns
+close_sim

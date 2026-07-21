@@ -1,0 +1,15 @@
+# compile vhdl design source files
+vhdl xil_defaultlib  \
+"../../../../MasterXSA.ip_user_files/bd/Coraz7/ip/Coraz7_smartconnect_0_0/bd_0/ip/ip_1/sim/bd_a985_psr_aclk_0.vhd" \
+"../../../../MasterXSA.ip_user_files/bd/Coraz7/ip/Coraz7_proc_sys_reset_0_0/sim/Coraz7_proc_sys_reset_0_0.vhd" \
+"../../../../MasterXSA.ip_user_files/bd/Coraz7/ip/Coraz7_axi_iic_0_0/sim/Coraz7_axi_iic_0_0.vhd" \
+"../../../../MasterXSA.ip_user_files/bd/Coraz7/ip/Coraz7_axi_quad_spi_0_0/sim/Coraz7_axi_quad_spi_0_0.vhd" \
+"../../../../MasterXSA.ip_user_files/bd/Coraz7/ip/Coraz7_axi_gpio_0_0/sim/Coraz7_axi_gpio_0_0.vhd" \
+"../../../../MasterXSA.ip_user_files/bd/Coraz7/ip/Coraz7_axi_gpio_0_1/sim/Coraz7_axi_gpio_0_1.vhd" \
+"../../../../MasterXSA.ip_user_files/bd/Coraz7/ip/Coraz7_PmodGPIO_0_0/src/PmodGPIO_axi_gpio_0_0/sim/PmodGPIO_axi_gpio_0_0.vhd" \
+"../../../../MasterXSA.ip_user_files/bd/Coraz7/ip/Coraz7_PmodGPIO_0_1/src/PmodGPIO_axi_gpio_0_0/sim/PmodGPIO_axi_gpio_0_0.vhd" \
+"../../../../MasterXSA.ip_user_files/bd/Coraz7/ip/Coraz7_axi_gpio_0_2/sim/Coraz7_axi_gpio_0_2.vhd" \
+"../../../../MasterXSA.ip_user_files/bd/Coraz7/ip/Coraz7_axi_quad_spi_0_1/sim/Coraz7_axi_quad_spi_0_1.vhd" \
+
+# Do not sort compile order
+nosort

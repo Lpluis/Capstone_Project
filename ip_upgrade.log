@@ -1,0 +1,1076 @@
+Copyright 1986-2022 Xilinx, Inc. All Rights Reserved. Copyright 2022-2026 Advanced Micro Devices, Inc. All Rights Reserved.
+---------------------------------------------------------------------------------------------------------------------------------------------
+| Tool Version : Vivado v.2026.1 (win64) Build 6511674 Tue Jun 16 11:02:23 MDT 2026
+| Date         : Tue Jul 21 14:00:50 2026
+| Host         : LuisDesktop running 64-bit major release  (build 9200)
+| Command      : upgrade_ip
+| Device       : xc7z007sclg400-1
+---------------------------------------------------------------------------------------------------------------------------------------------
+
+Upgrade Log for IP 'Coraz7_smartconnect_0_0'
+
+1. Summary
+----------
+
+SUCCESS in the upgrade of Coraz7_smartconnect_0_0 (xilinx.com:ip:smartconnect:1.0) from (Rev. 28) to (Rev. 29)
+
+After upgrade, an IP may have parameter and port differences compared to the original customization. Please review the parameters within the IP customization GUI to ensure proper functionality. Also, please review the updated IP instantiation template to ensure proper connectivity, and update your design if required.
+
+2. Connection and Interface Information
+---------------------------------------
+
+Connection and Interface information can not be compared for deferred elaboration IPs.
+Coraz7_smartconnect_0_0 may have connection or interface changes.
+
+
+3. Upgrade messages
+-------------------
+
+Set parameter ADVANCED_PROPERTIES to value __experimental_features__ {legacy_low_area_mode 1} (source 'default')
+
+
+
+
+
+
+Copyright 1986-2022 Xilinx, Inc. All Rights Reserved. Copyright 2022-2026 Advanced Micro Devices, Inc. All Rights Reserved.
+---------------------------------------------------------------------------------------------------------------------------------------------
+| Tool Version : Vivado v.2026.1 (win64) Build 6511674 Tue Jun 16 11:02:23 MDT 2026
+| Date         : Tue Jul 21 14:00:50 2026
+| Host         : LuisDesktop running 64-bit major release  (build 9200)
+| Command      : upgrade_ip
+| Device       : xc7z007sclg400-1
+---------------------------------------------------------------------------------------------------------------------------------------------
+
+Upgrade Log for IP 'Coraz7_processing_system7_0_0'
+
+1. Summary
+----------
+
+SUCCESS in the upgrade of Coraz7_processing_system7_0_0 (xilinx.com:ip:processing_system7:5.5) from (Rev. 8) to (Rev. 9)
+
+2. Upgrade messages
+-------------------
+
+WARNING: upgrade cannot add parameter PCW_TRACE_INTERNAL_WIDTH with default value 32 : a parameter called PCW_TRACE_INTERNAL_WIDTH already exists in processing_system7_v5_5
+WARNING: upgrade cannot add parameter PCW_USE_AXI_NONSECURE with default value 0 : a parameter called PCW_USE_AXI_NONSECURE already exists in processing_system7_v5_5
+WARNING: upgrade cannot add parameter PCW_EN_PTP_ENET0 with default value 1 : a parameter called PCW_EN_PTP_ENET0 already exists in processing_system7_v5_5
+WARNING: upgrade cannot add parameter PCW_EN_PTP_ENET0 with default value 1 : a parameter called PCW_EN_PTP_ENET0 already exists in processing_system7_v5_5
+WARNING: upgrade cannot add parameter PCW_GP0_NUM_WRITE_THREADS with default value 4 : a parameter called PCW_GP0_NUM_WRITE_THREADS already exists in processing_system7_v5_5
+WARNING: upgrade cannot add parameter PCW_GP0_NUM_READ_THREADS with default value 4 : a parameter called PCW_GP0_NUM_READ_THREADS already exists in processing_system7_v5_5
+WARNING: upgrade cannot add parameter PCW_GP1_NUM_WRITE_THREADS with default value 4 : a parameter called PCW_GP1_NUM_WRITE_THREADS already exists in processing_system7_v5_5
+WARNING: upgrade cannot add parameter PCW_GP1_NUM_READ_THREADS with default value 4 : a parameter called PCW_GP1_NUM_READ_THREADS already exists in processing_system7_v5_5
+WARNING: upgrade cannot add parameter PCW_GP0_EN_MODIFIABLE_TXN with default value 0 : a parameter called PCW_GP0_EN_MODIFIABLE_TXN already exists in processing_system7_v5_5
+WARNING: upgrade cannot add parameter PCW_GP1_EN_MODIFIABLE_TXN with default value 0 : a parameter called PCW_GP1_EN_MODIFIABLE_TXN already exists in processing_system7_v5_5
+
+
+
+
+
+
+Copyright 1986-2022 Xilinx, Inc. All Rights Reserved. Copyright 2022-2026 Advanced Micro Devices, Inc. All Rights Reserved.
+---------------------------------------------------------------------------------------------------------------------------------------------
+| Tool Version : Vivado v.2026.1 (win64) Build 6511674 Tue Jun 16 11:02:23 MDT 2026
+| Date         : Tue Jul 21 14:00:50 2026
+| Host         : LuisDesktop running 64-bit major release  (build 9200)
+| Command      : upgrade_ip
+| Device       : xc7z007sclg400-1
+---------------------------------------------------------------------------------------------------------------------------------------------
+
+Upgrade Log for IP 'Coraz7_proc_sys_reset_0_0'
+
+1. Summary
+----------
+
+SUCCESS in the update of Coraz7_proc_sys_reset_0_0 (xilinx.com:ip:proc_sys_reset:5.0 (Rev. 17)) to current project options.
+
+
+
+
+
+
+Copyright 1986-2022 Xilinx, Inc. All Rights Reserved. Copyright 2022-2026 Advanced Micro Devices, Inc. All Rights Reserved.
+---------------------------------------------------------------------------------------------------------------------------------------------
+| Tool Version : Vivado v.2026.1 (win64) Build 6511674 Tue Jun 16 11:02:23 MDT 2026
+| Date         : Tue Jul 21 14:00:50 2026
+| Host         : LuisDesktop running 64-bit major release  (build 9200)
+| Command      : upgrade_ip
+| Device       : xc7z007sclg400-1
+---------------------------------------------------------------------------------------------------------------------------------------------
+
+Upgrade Log for IP 'Coraz7_axi_vip_0_0'
+
+1. Summary
+----------
+
+SUCCESS in the upgrade of Coraz7_axi_vip_0_0 (xilinx.com:ip:axi_vip:1.1) from (Rev. 22) to (Rev. 23)
+
+
+
+
+
+
+Copyright 1986-2022 Xilinx, Inc. All Rights Reserved. Copyright 2022-2026 Advanced Micro Devices, Inc. All Rights Reserved.
+---------------------------------------------------------------------------------------------------------------------------------------------
+| Tool Version : Vivado v.2026.1 (win64) Build 6511674 Tue Jun 16 11:02:23 MDT 2026
+| Date         : Tue Jul 21 14:00:50 2026
+| Host         : LuisDesktop running 64-bit major release  (build 9200)
+| Command      : upgrade_ip
+| Device       : xc7z007sclg400-1
+---------------------------------------------------------------------------------------------------------------------------------------------
+
+Upgrade Log for IP 'Coraz7_axi_quad_spi_0_1'
+
+1. Summary
+----------
+
+SUCCESS in the upgrade of Coraz7_axi_quad_spi_0_1 (xilinx.com:ip:axi_quad_spi:3.2) from (Rev. 35) to (Rev. 36)
+
+
+
+
+
+
+Copyright 1986-2022 Xilinx, Inc. All Rights Reserved. Copyright 2022-2026 Advanced Micro Devices, Inc. All Rights Reserved.
+---------------------------------------------------------------------------------------------------------------------------------------------
+| Tool Version : Vivado v.2026.1 (win64) Build 6511674 Tue Jun 16 11:02:23 MDT 2026
+| Date         : Tue Jul 21 14:00:50 2026
+| Host         : LuisDesktop running 64-bit major release  (build 9200)
+| Command      : upgrade_ip
+| Device       : xc7z007sclg400-1
+---------------------------------------------------------------------------------------------------------------------------------------------
+
+Upgrade Log for IP 'Coraz7_axi_quad_spi_0_0'
+
+1. Summary
+----------
+
+CAUTION (success, with warnings) in the upgrade of Coraz7_axi_quad_spi_0_0 (xilinx.com:ip:axi_quad_spi:3.2) from (Rev. 35) to (Rev. 36)
+
+After upgrade, an IP may have parameter differences compared to the original customization. Please review the parameters within the IP customization GUI to ensure proper functionality.
+
+2. Customization warnings
+-------------------------
+
+The normal upgrade process failed due to validation failures in the given configuration. Attempting partial upgrade to set as many user parameters as possible. Please check the parameters whose values were not applied.
+
+Unable to set the value 'shield_spi' on parameter 'QSPI Board Interface' due to the following failure - 
+Value 'shield_spi' is out of the range for parameter 'QSPI Board Interface(QSPI_BOARD_INTERFACE)' for BD Cell 'Coraz7_axi_quad_spi_0_0' . Valid values are - Custom
+. Restoring to an old valid value of 'Custom'
+
+
+3. Debug Commands
+-----------------
+
+  The following debug information can be passed to Vivado as Tcl commands,
+in order to validate or debug the output of the upgrade flow.
+  You may consult any warnings from within this upgrade, and alter or remove
+the configuration parameter(s) which caused the warning; then execute the Tcl
+commands, and use the IP Customization GUI to verify the IP configuration.
+
+create_ip -vlnv xilinx.com:ip:axi_quad_spi:3.2 -user_name Coraz7_axi_quad_spi_0_0
+set_property -dict "\
+  CONFIG.AXI_LITE.ADDR_WIDTH {7} \
+  CONFIG.AXI_LITE.ARUSER_WIDTH {0} \
+  CONFIG.AXI_LITE.AWUSER_WIDTH {0} \
+  CONFIG.AXI_LITE.BUSER_WIDTH {0} \
+  CONFIG.AXI_LITE.CLK_DOMAIN {Coraz7_processing_system7_0_0_FCLK_CLK0} \
+  CONFIG.AXI_LITE.DATA_WIDTH {32} \
+  CONFIG.AXI_LITE.FREQ_HZ {50000000} \
+  CONFIG.AXI_LITE.HAS_BRESP {1} \
+  CONFIG.AXI_LITE.HAS_BURST {0} \
+  CONFIG.AXI_LITE.HAS_CACHE {0} \
+  CONFIG.AXI_LITE.HAS_LOCK {0} \
+  CONFIG.AXI_LITE.HAS_PROT {0} \
+  CONFIG.AXI_LITE.HAS_QOS {0} \
+  CONFIG.AXI_LITE.HAS_REGION {0} \
+  CONFIG.AXI_LITE.HAS_RRESP {1} \
+  CONFIG.AXI_LITE.HAS_WSTRB {1} \
+  CONFIG.AXI_LITE.ID_WIDTH {0} \
+  CONFIG.AXI_LITE.INSERT_VIP {0} \
+  CONFIG.AXI_LITE.MAX_BURST_LENGTH {1} \
+  CONFIG.AXI_LITE.NUM_READ_OUTSTANDING {8} \
+  CONFIG.AXI_LITE.NUM_READ_THREADS {1} \
+  CONFIG.AXI_LITE.NUM_WRITE_OUTSTANDING {8} \
+  CONFIG.AXI_LITE.NUM_WRITE_THREADS {1} \
+  CONFIG.AXI_LITE.PHASE {0.0} \
+  CONFIG.AXI_LITE.PROTOCOL {AXI4LITE} \
+  CONFIG.AXI_LITE.READ_WRITE_MODE {READ_WRITE} \
+  CONFIG.AXI_LITE.RUSER_BITS_PER_BYTE {0} \
+  CONFIG.AXI_LITE.RUSER_WIDTH {0} \
+  CONFIG.AXI_LITE.SUPPORTS_NARROW_BURST {0} \
+  CONFIG.AXI_LITE.WUSER_BITS_PER_BYTE {0} \
+  CONFIG.AXI_LITE.WUSER_WIDTH {0} \
+  CONFIG.Async_Clk {0} \
+  CONFIG.C_BYTE_LEVEL_INTERRUPT_EN {0} \
+  CONFIG.C_DUAL_QUAD_MODE {0} \
+  CONFIG.C_FAMILY {zynq} \
+  CONFIG.C_FIFO_DEPTH {16} \
+  CONFIG.C_INSTANCE {axi_quad_spi_inst} \
+  CONFIG.C_NUM_SS_BITS {1} \
+  CONFIG.C_NUM_TRANSFER_BITS {8} \
+  CONFIG.C_SCK_RATIO {16} \
+  CONFIG.C_SCK_RATIO1 {1} \
+  CONFIG.C_SELECT_XPM {0} \
+  CONFIG.C_SHARED_STARTUP {0} \
+  CONFIG.C_SPI_MEMORY {1} \
+  CONFIG.C_SPI_MEM_ADDR_BITS {24} \
+  CONFIG.C_SPI_MODE {0} \
+  CONFIG.C_SUB_FAMILY {zynq} \
+  CONFIG.C_S_AXI4_BASEADDR {0xFFFFFFFF} \
+  CONFIG.C_S_AXI4_HIGHADDR {0x00000000} \
+  CONFIG.C_S_AXI4_ID_WIDTH {4} \
+  CONFIG.C_TYPE_OF_AXI4_INTERFACE {0} \
+  CONFIG.C_USE_STARTUP {0} \
+  CONFIG.C_USE_STARTUP_INT {0} \
+  CONFIG.C_XIP_MODE {0} \
+  CONFIG.C_XIP_PERF_MODE {1} \
+  CONFIG.Component_Name {Coraz7_axi_quad_spi_0_0} \
+  CONFIG.FIFO_INCLUDED {1} \
+  CONFIG.Master_mode {1} \
+  CONFIG.Multiples16 {1} \
+  CONFIG.QSPI_BOARD_INTERFACE {shield_spi} \
+  CONFIG.SPI_0.BOARD.ASSOCIATED_PARAM {QSPI_BOARD_INTERFACE} \
+  CONFIG.UC_FAMILY {0} \
+  CONFIG.USE_BOARD_FLOW {true} \
+  CONFIG.interrupt.PortWidth {1} \
+  CONFIG.interrupt.SENSITIVITY {EDGE_RISING} \
+  CONFIG.lite_clk.ASSOCIATED_BUSIF {AXI_LITE} \
+  CONFIG.lite_clk.ASSOCIATED_PORT {} \
+  CONFIG.lite_clk.ASSOCIATED_RESET {s_axi_aresetn} \
+  CONFIG.lite_clk.CLK_DOMAIN {Coraz7_processing_system7_0_0_FCLK_CLK0} \
+  CONFIG.lite_clk.FREQ_HZ {50000000} \
+  CONFIG.lite_clk.FREQ_TOLERANCE_HZ {0} \
+  CONFIG.lite_clk.INSERT_VIP {0} \
+  CONFIG.lite_clk.PHASE {0.0} \
+  CONFIG.lite_reset.INSERT_VIP {0} \
+  CONFIG.lite_reset.POLARITY {ACTIVE_LOW} \
+  CONFIG.spi_clk.ASSOCIATED_BUSIF {SPI_0} \
+  CONFIG.spi_clk.ASSOCIATED_PORT {} \
+  CONFIG.spi_clk.ASSOCIATED_RESET {} \
+  CONFIG.spi_clk.CLK_DOMAIN {Coraz7_processing_system7_0_0_FCLK_CLK0} \
+  CONFIG.spi_clk.FREQ_HZ {50000000} \
+  CONFIG.spi_clk.FREQ_TOLERANCE_HZ {0} \
+  CONFIG.spi_clk.INSERT_VIP {0} \
+  CONFIG.spi_clk.PHASE {0.0} " [get_ips Coraz7_axi_quad_spi_0_0]
+
+
+
+
+
+
+
+Copyright 1986-2022 Xilinx, Inc. All Rights Reserved. Copyright 2022-2026 Advanced Micro Devices, Inc. All Rights Reserved.
+---------------------------------------------------------------------------------------------------------------------------------------------
+| Tool Version : Vivado v.2026.1 (win64) Build 6511674 Tue Jun 16 11:02:23 MDT 2026
+| Date         : Tue Jul 21 14:00:50 2026
+| Host         : LuisDesktop running 64-bit major release  (build 9200)
+| Command      : upgrade_ip
+| Device       : xc7z007sclg400-1
+---------------------------------------------------------------------------------------------------------------------------------------------
+
+Upgrade Log for IP 'Coraz7_axi_iic_0_0'
+
+1. Summary
+----------
+
+CAUTION (success, with warnings) in the upgrade of Coraz7_axi_iic_0_0 (xilinx.com:ip:axi_iic:2.1) from (Rev. 11) to (Rev. 12)
+
+After upgrade, an IP may have parameter differences compared to the original customization. Please review the parameters within the IP customization GUI to ensure proper functionality.
+
+2. Customization warnings
+-------------------------
+
+The normal upgrade process failed due to validation failures in the given configuration. Attempting partial upgrade to set as many user parameters as possible. Please check the parameters whose values were not applied.
+
+Unable to set the value 'shield_i2c' on parameter 'IIC Board Interface' due to the following failure - 
+Value 'shield_i2c' is out of the range for parameter 'IIC Board Interface(IIC_BOARD_INTERFACE)' for BD Cell 'Coraz7_axi_iic_0_0' . Valid values are - Custom
+. Restoring to an old valid value of 'Custom'
+
+
+3. Debug Commands
+-----------------
+
+  The following debug information can be passed to Vivado as Tcl commands,
+in order to validate or debug the output of the upgrade flow.
+  You may consult any warnings from within this upgrade, and alter or remove
+the configuration parameter(s) which caused the warning; then execute the Tcl
+commands, and use the IP Customization GUI to verify the IP configuration.
+
+create_ip -vlnv xilinx.com:ip:axi_iic:2.1 -user_name Coraz7_axi_iic_0_0
+set_property -dict "\
+  CONFIG.AXI_ACLK_FREQ_MHZ {50.0} \
+  CONFIG.C_DEFAULT_VALUE {0x00} \
+  CONFIG.C_DISABLE_SETUP_VIOLATION_CHECK {0} \
+  CONFIG.C_GPO_WIDTH {1} \
+  CONFIG.C_SCL_INERTIAL_DELAY {0} \
+  CONFIG.C_SDA_INERTIAL_DELAY {0} \
+  CONFIG.C_SDA_LEVEL {1} \
+  CONFIG.C_STATIC_TIMING_REG_WIDTH {0} \
+  CONFIG.C_TIMING_REG_WIDTH {32} \
+  CONFIG.Component_Name {Coraz7_axi_iic_0_0} \
+  CONFIG.IIC.BOARD.ASSOCIATED_PARAM {IIC_BOARD_INTERFACE} \
+  CONFIG.IIC_BOARD_INTERFACE {shield_i2c} \
+  CONFIG.IIC_FREQ_KHZ {100} \
+  CONFIG.INTERRUPT.PortWidth {1} \
+  CONFIG.INTERRUPT.SENSITIVITY {LEVEL_HIGH} \
+  CONFIG.S_AXI.ADDR_WIDTH {9} \
+  CONFIG.S_AXI.ARUSER_WIDTH {0} \
+  CONFIG.S_AXI.AWUSER_WIDTH {0} \
+  CONFIG.S_AXI.BUSER_WIDTH {0} \
+  CONFIG.S_AXI.CLK_DOMAIN {Coraz7_processing_system7_0_0_FCLK_CLK0} \
+  CONFIG.S_AXI.DATA_WIDTH {32} \
+  CONFIG.S_AXI.FREQ_HZ {50000000} \
+  CONFIG.S_AXI.HAS_BRESP {1} \
+  CONFIG.S_AXI.HAS_BURST {0} \
+  CONFIG.S_AXI.HAS_CACHE {0} \
+  CONFIG.S_AXI.HAS_LOCK {0} \
+  CONFIG.S_AXI.HAS_PROT {0} \
+  CONFIG.S_AXI.HAS_QOS {0} \
+  CONFIG.S_AXI.HAS_REGION {0} \
+  CONFIG.S_AXI.HAS_RRESP {1} \
+  CONFIG.S_AXI.HAS_WSTRB {1} \
+  CONFIG.S_AXI.ID_WIDTH {0} \
+  CONFIG.S_AXI.INSERT_VIP {0} \
+  CONFIG.S_AXI.MAX_BURST_LENGTH {1} \
+  CONFIG.S_AXI.NUM_READ_OUTSTANDING {8} \
+  CONFIG.S_AXI.NUM_READ_THREADS {1} \
+  CONFIG.S_AXI.NUM_WRITE_OUTSTANDING {8} \
+  CONFIG.S_AXI.NUM_WRITE_THREADS {1} \
+  CONFIG.S_AXI.PHASE {0.0} \
+  CONFIG.S_AXI.PROTOCOL {AXI4LITE} \
+  CONFIG.S_AXI.READ_WRITE_MODE {READ_WRITE} \
+  CONFIG.S_AXI.RUSER_BITS_PER_BYTE {0} \
+  CONFIG.S_AXI.RUSER_WIDTH {0} \
+  CONFIG.S_AXI.SUPPORTS_NARROW_BURST {0} \
+  CONFIG.S_AXI.WUSER_BITS_PER_BYTE {0} \
+  CONFIG.S_AXI.WUSER_WIDTH {0} \
+  CONFIG.S_AXI_ACLK.ASSOCIATED_BUSIF {S_AXI} \
+  CONFIG.S_AXI_ACLK.ASSOCIATED_PORT {} \
+  CONFIG.S_AXI_ACLK.ASSOCIATED_RESET {s_axi_aresetn} \
+  CONFIG.S_AXI_ACLK.CLK_DOMAIN {Coraz7_processing_system7_0_0_FCLK_CLK0} \
+  CONFIG.S_AXI_ACLK.FREQ_HZ {50000000} \
+  CONFIG.S_AXI_ACLK.FREQ_TOLERANCE_HZ {0} \
+  CONFIG.S_AXI_ACLK.INSERT_VIP {0} \
+  CONFIG.S_AXI_ACLK.PHASE {0.0} \
+  CONFIG.S_AXI_ARESETN.INSERT_VIP {0} \
+  CONFIG.S_AXI_ARESETN.POLARITY {ACTIVE_LOW} \
+  CONFIG.TEN_BIT_ADR {7_bit} \
+  CONFIG.USE_BOARD_FLOW {true} " [get_ips Coraz7_axi_iic_0_0]
+
+
+
+
+
+
+
+Copyright 1986-2022 Xilinx, Inc. All Rights Reserved. Copyright 2022-2026 Advanced Micro Devices, Inc. All Rights Reserved.
+---------------------------------------------------------------------------------------------------------------------------------------------
+| Tool Version : Vivado v.2026.1 (win64) Build 6511674 Tue Jun 16 11:02:23 MDT 2026
+| Date         : Tue Jul 21 14:00:50 2026
+| Host         : LuisDesktop running 64-bit major release  (build 9200)
+| Command      : upgrade_ip
+| Device       : xc7z007sclg400-1
+---------------------------------------------------------------------------------------------------------------------------------------------
+
+Upgrade Log for IP 'Coraz7_axi_gpio_0_2'
+
+1. Summary
+----------
+
+SUCCESS in the upgrade of Coraz7_axi_gpio_0_2 (xilinx.com:ip:axi_gpio:2.0) from (Rev. 37) to (Rev. 38)
+
+
+
+
+
+
+Copyright 1986-2022 Xilinx, Inc. All Rights Reserved. Copyright 2022-2026 Advanced Micro Devices, Inc. All Rights Reserved.
+---------------------------------------------------------------------------------------------------------------------------------------------
+| Tool Version : Vivado v.2026.1 (win64) Build 6511674 Tue Jun 16 11:02:23 MDT 2026
+| Date         : Tue Jul 21 14:00:50 2026
+| Host         : LuisDesktop running 64-bit major release  (build 9200)
+| Command      : upgrade_ip
+| Device       : xc7z007sclg400-1
+---------------------------------------------------------------------------------------------------------------------------------------------
+
+Upgrade Log for IP 'Coraz7_axi_gpio_0_1'
+
+1. Summary
+----------
+
+CAUTION (success, with warnings) in the upgrade of Coraz7_axi_gpio_0_1 (xilinx.com:ip:axi_gpio:2.0) from (Rev. 37) to (Rev. 38)
+
+After upgrade, an IP may have parameter differences compared to the original customization. Please review the parameters within the IP customization GUI to ensure proper functionality.
+
+2. Customization warnings
+-------------------------
+
+The normal upgrade process failed due to validation failures in the given configuration. Attempting partial upgrade to set as many user parameters as possible. Please check the parameters whose values were not applied.
+
+Unable to set the value 'btns_2bits' on parameter 'GPIO BOARD INTERFACE' due to the following failure - 
+Value 'btns_2bits' is out of the range for parameter 'GPIO BOARD INTERFACE(GPIO_BOARD_INTERFACE)' for BD Cell 'Coraz7_axi_gpio_0_1' . Valid values are - Custom
+. Restoring to an old valid value of 'Custom'
+
+
+3. Debug Commands
+-----------------
+
+  The following debug information can be passed to Vivado as Tcl commands,
+in order to validate or debug the output of the upgrade flow.
+  You may consult any warnings from within this upgrade, and alter or remove
+the configuration parameter(s) which caused the warning; then execute the Tcl
+commands, and use the IP Customization GUI to verify the IP configuration.
+
+create_ip -vlnv xilinx.com:ip:axi_gpio:2.0 -user_name Coraz7_axi_gpio_0_1
+set_property -dict "\
+  CONFIG.C_ALL_INPUTS {1} \
+  CONFIG.C_ALL_INPUTS_2 {0} \
+  CONFIG.C_ALL_OUTPUTS {0} \
+  CONFIG.C_ALL_OUTPUTS_2 {0} \
+  CONFIG.C_DOUT_DEFAULT {0x00000000} \
+  CONFIG.C_DOUT_DEFAULT_2 {0x00000000} \
+  CONFIG.C_GPIO2_WIDTH {32} \
+  CONFIG.C_GPIO_WIDTH {2} \
+  CONFIG.C_INTERRUPT_PRESENT {0} \
+  CONFIG.C_IS_DUAL {0} \
+  CONFIG.C_TRI_DEFAULT {0xFFFFFFFF} \
+  CONFIG.C_TRI_DEFAULT_2 {0xFFFFFFFF} \
+  CONFIG.Component_Name {Coraz7_axi_gpio_0_1} \
+  CONFIG.GPIO.BOARD.ASSOCIATED_PARAM {GPIO_BOARD_INTERFACE} \
+  CONFIG.GPIO2_BOARD_INTERFACE {Custom} \
+  CONFIG.GPIO_BOARD_INTERFACE {btns_2bits} \
+  CONFIG.S_AXI.ADDR_WIDTH {9} \
+  CONFIG.S_AXI.ARUSER_WIDTH {0} \
+  CONFIG.S_AXI.AWUSER_WIDTH {0} \
+  CONFIG.S_AXI.BUSER_WIDTH {0} \
+  CONFIG.S_AXI.CLK_DOMAIN {Coraz7_processing_system7_0_0_FCLK_CLK0} \
+  CONFIG.S_AXI.DATA_WIDTH {32} \
+  CONFIG.S_AXI.FREQ_HZ {50000000} \
+  CONFIG.S_AXI.HAS_BRESP {1} \
+  CONFIG.S_AXI.HAS_BURST {0} \
+  CONFIG.S_AXI.HAS_CACHE {0} \
+  CONFIG.S_AXI.HAS_LOCK {0} \
+  CONFIG.S_AXI.HAS_PROT {0} \
+  CONFIG.S_AXI.HAS_QOS {0} \
+  CONFIG.S_AXI.HAS_REGION {0} \
+  CONFIG.S_AXI.HAS_RRESP {1} \
+  CONFIG.S_AXI.HAS_WSTRB {1} \
+  CONFIG.S_AXI.ID_WIDTH {0} \
+  CONFIG.S_AXI.INSERT_VIP {0} \
+  CONFIG.S_AXI.MAX_BURST_LENGTH {1} \
+  CONFIG.S_AXI.NUM_READ_OUTSTANDING {8} \
+  CONFIG.S_AXI.NUM_READ_THREADS {1} \
+  CONFIG.S_AXI.NUM_WRITE_OUTSTANDING {8} \
+  CONFIG.S_AXI.NUM_WRITE_THREADS {1} \
+  CONFIG.S_AXI.PHASE {0.0} \
+  CONFIG.S_AXI.PROTOCOL {AXI4LITE} \
+  CONFIG.S_AXI.READ_WRITE_MODE {READ_WRITE} \
+  CONFIG.S_AXI.RUSER_BITS_PER_BYTE {0} \
+  CONFIG.S_AXI.RUSER_WIDTH {0} \
+  CONFIG.S_AXI.SUPPORTS_NARROW_BURST {0} \
+  CONFIG.S_AXI.WUSER_BITS_PER_BYTE {0} \
+  CONFIG.S_AXI.WUSER_WIDTH {0} \
+  CONFIG.S_AXI_ACLK.ASSOCIATED_BUSIF {S_AXI} \
+  CONFIG.S_AXI_ACLK.ASSOCIATED_PORT {} \
+  CONFIG.S_AXI_ACLK.ASSOCIATED_RESET {s_axi_aresetn} \
+  CONFIG.S_AXI_ACLK.CLK_DOMAIN {Coraz7_processing_system7_0_0_FCLK_CLK0} \
+  CONFIG.S_AXI_ACLK.FREQ_HZ {50000000} \
+  CONFIG.S_AXI_ACLK.FREQ_TOLERANCE_HZ {0} \
+  CONFIG.S_AXI_ACLK.INSERT_VIP {0} \
+  CONFIG.S_AXI_ACLK.PHASE {0.0} \
+  CONFIG.S_AXI_ARESETN.INSERT_VIP {0} \
+  CONFIG.S_AXI_ARESETN.POLARITY {ACTIVE_LOW} \
+  CONFIG.USE_BOARD_FLOW {true} " [get_ips Coraz7_axi_gpio_0_1]
+
+
+
+
+
+
+
+Copyright 1986-2022 Xilinx, Inc. All Rights Reserved. Copyright 2022-2026 Advanced Micro Devices, Inc. All Rights Reserved.
+---------------------------------------------------------------------------------------------------------------------------------------------
+| Tool Version : Vivado v.2026.1 (win64) Build 6511674 Tue Jun 16 11:02:23 MDT 2026
+| Date         : Tue Jul 21 14:00:50 2026
+| Host         : LuisDesktop running 64-bit major release  (build 9200)
+| Command      : upgrade_ip
+| Device       : xc7z007sclg400-1
+---------------------------------------------------------------------------------------------------------------------------------------------
+
+Upgrade Log for IP 'Coraz7_axi_gpio_0_0'
+
+1. Summary
+----------
+
+CAUTION (success, with warnings) in the upgrade of Coraz7_axi_gpio_0_0 (xilinx.com:ip:axi_gpio:2.0) from (Rev. 37) to (Rev. 38)
+
+After upgrade, an IP may have parameter differences compared to the original customization. Please review the parameters within the IP customization GUI to ensure proper functionality.
+
+2. Customization warnings
+-------------------------
+
+The normal upgrade process failed due to validation failures in the given configuration. Attempting partial upgrade to set as many user parameters as possible. Please check the parameters whose values were not applied.
+
+Unable to set the value 'rgb_leds' on parameter 'GPIO BOARD INTERFACE' due to the following failure - 
+Value 'rgb_leds' is out of the range for parameter 'GPIO BOARD INTERFACE(GPIO_BOARD_INTERFACE)' for BD Cell 'Coraz7_axi_gpio_0_0' . Valid values are - Custom
+. Restoring to an old valid value of 'Custom'
+
+
+3. Debug Commands
+-----------------
+
+  The following debug information can be passed to Vivado as Tcl commands,
+in order to validate or debug the output of the upgrade flow.
+  You may consult any warnings from within this upgrade, and alter or remove
+the configuration parameter(s) which caused the warning; then execute the Tcl
+commands, and use the IP Customization GUI to verify the IP configuration.
+
+create_ip -vlnv xilinx.com:ip:axi_gpio:2.0 -user_name Coraz7_axi_gpio_0_0
+set_property -dict "\
+  CONFIG.C_ALL_INPUTS {0} \
+  CONFIG.C_ALL_INPUTS_2 {0} \
+  CONFIG.C_ALL_OUTPUTS {1} \
+  CONFIG.C_ALL_OUTPUTS_2 {0} \
+  CONFIG.C_DOUT_DEFAULT {0x00000000} \
+  CONFIG.C_DOUT_DEFAULT_2 {0x00000000} \
+  CONFIG.C_GPIO2_WIDTH {32} \
+  CONFIG.C_GPIO_WIDTH {6} \
+  CONFIG.C_INTERRUPT_PRESENT {0} \
+  CONFIG.C_IS_DUAL {0} \
+  CONFIG.C_TRI_DEFAULT {0xFFFFFFFF} \
+  CONFIG.C_TRI_DEFAULT_2 {0xFFFFFFFF} \
+  CONFIG.Component_Name {Coraz7_axi_gpio_0_0} \
+  CONFIG.GPIO.BOARD.ASSOCIATED_PARAM {GPIO_BOARD_INTERFACE} \
+  CONFIG.GPIO2_BOARD_INTERFACE {Custom} \
+  CONFIG.GPIO_BOARD_INTERFACE {rgb_leds} \
+  CONFIG.S_AXI.ADDR_WIDTH {9} \
+  CONFIG.S_AXI.ARUSER_WIDTH {0} \
+  CONFIG.S_AXI.AWUSER_WIDTH {0} \
+  CONFIG.S_AXI.BUSER_WIDTH {0} \
+  CONFIG.S_AXI.CLK_DOMAIN {Coraz7_processing_system7_0_0_FCLK_CLK0} \
+  CONFIG.S_AXI.DATA_WIDTH {32} \
+  CONFIG.S_AXI.FREQ_HZ {50000000} \
+  CONFIG.S_AXI.HAS_BRESP {1} \
+  CONFIG.S_AXI.HAS_BURST {0} \
+  CONFIG.S_AXI.HAS_CACHE {0} \
+  CONFIG.S_AXI.HAS_LOCK {0} \
+  CONFIG.S_AXI.HAS_PROT {0} \
+  CONFIG.S_AXI.HAS_QOS {0} \
+  CONFIG.S_AXI.HAS_REGION {0} \
+  CONFIG.S_AXI.HAS_RRESP {1} \
+  CONFIG.S_AXI.HAS_WSTRB {1} \
+  CONFIG.S_AXI.ID_WIDTH {0} \
+  CONFIG.S_AXI.INSERT_VIP {0} \
+  CONFIG.S_AXI.MAX_BURST_LENGTH {1} \
+  CONFIG.S_AXI.NUM_READ_OUTSTANDING {8} \
+  CONFIG.S_AXI.NUM_READ_THREADS {1} \
+  CONFIG.S_AXI.NUM_WRITE_OUTSTANDING {8} \
+  CONFIG.S_AXI.NUM_WRITE_THREADS {1} \
+  CONFIG.S_AXI.PHASE {0.0} \
+  CONFIG.S_AXI.PROTOCOL {AXI4LITE} \
+  CONFIG.S_AXI.READ_WRITE_MODE {READ_WRITE} \
+  CONFIG.S_AXI.RUSER_BITS_PER_BYTE {0} \
+  CONFIG.S_AXI.RUSER_WIDTH {0} \
+  CONFIG.S_AXI.SUPPORTS_NARROW_BURST {0} \
+  CONFIG.S_AXI.WUSER_BITS_PER_BYTE {0} \
+  CONFIG.S_AXI.WUSER_WIDTH {0} \
+  CONFIG.S_AXI_ACLK.ASSOCIATED_BUSIF {S_AXI} \
+  CONFIG.S_AXI_ACLK.ASSOCIATED_PORT {} \
+  CONFIG.S_AXI_ACLK.ASSOCIATED_RESET {s_axi_aresetn} \
+  CONFIG.S_AXI_ACLK.CLK_DOMAIN {Coraz7_processing_system7_0_0_FCLK_CLK0} \
+  CONFIG.S_AXI_ACLK.FREQ_HZ {50000000} \
+  CONFIG.S_AXI_ACLK.FREQ_TOLERANCE_HZ {0} \
+  CONFIG.S_AXI_ACLK.INSERT_VIP {0} \
+  CONFIG.S_AXI_ACLK.PHASE {0.0} \
+  CONFIG.S_AXI_ARESETN.INSERT_VIP {0} \
+  CONFIG.S_AXI_ARESETN.POLARITY {ACTIVE_LOW} \
+  CONFIG.USE_BOARD_FLOW {true} " [get_ips Coraz7_axi_gpio_0_0]
+
+
+
+
+
+
+
+Copyright 1986-2022 Xilinx, Inc. All Rights Reserved. Copyright 2022-2026 Advanced Micro Devices, Inc. All Rights Reserved.
+---------------------------------------------------------------------------------------------------------------------------------------------
+| Tool Version : Vivado v.2026.1 (win64) Build 6511674 Tue Jun 16 11:02:23 MDT 2026
+| Date         : Tue Jul 21 14:00:49 2026
+| Host         : LuisDesktop running 64-bit major release  (build 9200)
+| Command      : upgrade_ip
+| Device       : xc7z007sclg400-1
+---------------------------------------------------------------------------------------------------------------------------------------------
+
+Upgrade Log for IP 'Coraz7_PmodGPIO_0_1'
+
+1. Summary
+----------
+
+CAUTION (success, with warnings) in the update of Coraz7_PmodGPIO_0_1 (digilentinc.com:IP:PmodGPIO:1.0 (Rev. 10)) to current project options.
+
+After upgrade, an IP may have parameter differences compared to the original customization. Please review the parameters within the IP customization GUI to ensure proper functionality.
+
+2. Customization warnings
+-------------------------
+
+The normal upgrade process failed due to validation failures in the given configuration. Attempting partial upgrade to set as many user parameters as possible. Please check the parameters whose values were not applied.
+
+Unable to set the value 'jb' on parameter 'Pmod' due to the following failure - 
+Value 'jb' is out of the range for parameter 'Pmod(PMOD)' for BD Cell 'Coraz7_PmodGPIO_0_1' . Valid values are - Custom
+. Restoring to an old valid value of 'Custom'
+
+
+3. Debug Commands
+-----------------
+
+  The following debug information can be passed to Vivado as Tcl commands,
+in order to validate or debug the output of the upgrade flow.
+  You may consult any warnings from within this upgrade, and alter or remove
+the configuration parameter(s) which caused the warning; then execute the Tcl
+commands, and use the IP Customization GUI to verify the IP configuration.
+
+create_ip -vlnv digilentinc.com:IP:PmodGPIO:1.0 -user_name Coraz7_PmodGPIO_0_1
+set_property -dict "\
+  CONFIG.AXI_LITE_GPIO.ADDR_WIDTH {9} \
+  CONFIG.AXI_LITE_GPIO.ARUSER_WIDTH {0} \
+  CONFIG.AXI_LITE_GPIO.AWUSER_WIDTH {0} \
+  CONFIG.AXI_LITE_GPIO.BUSER_WIDTH {0} \
+  CONFIG.AXI_LITE_GPIO.CLK_DOMAIN {Coraz7_processing_system7_0_0_FCLK_CLK0} \
+  CONFIG.AXI_LITE_GPIO.DATA_WIDTH {32} \
+  CONFIG.AXI_LITE_GPIO.FREQ_HZ {50000000} \
+  CONFIG.AXI_LITE_GPIO.HAS_BRESP {1} \
+  CONFIG.AXI_LITE_GPIO.HAS_BURST {0} \
+  CONFIG.AXI_LITE_GPIO.HAS_CACHE {0} \
+  CONFIG.AXI_LITE_GPIO.HAS_LOCK {0} \
+  CONFIG.AXI_LITE_GPIO.HAS_PROT {0} \
+  CONFIG.AXI_LITE_GPIO.HAS_QOS {0} \
+  CONFIG.AXI_LITE_GPIO.HAS_REGION {0} \
+  CONFIG.AXI_LITE_GPIO.HAS_RRESP {1} \
+  CONFIG.AXI_LITE_GPIO.HAS_WSTRB {1} \
+  CONFIG.AXI_LITE_GPIO.ID_WIDTH {0} \
+  CONFIG.AXI_LITE_GPIO.INSERT_VIP {0} \
+  CONFIG.AXI_LITE_GPIO.MAX_BURST_LENGTH {1} \
+  CONFIG.AXI_LITE_GPIO.NUM_READ_OUTSTANDING {1} \
+  CONFIG.AXI_LITE_GPIO.NUM_READ_THREADS {1} \
+  CONFIG.AXI_LITE_GPIO.NUM_WRITE_OUTSTANDING {1} \
+  CONFIG.AXI_LITE_GPIO.NUM_WRITE_THREADS {1} \
+  CONFIG.AXI_LITE_GPIO.PHASE {0.0} \
+  CONFIG.AXI_LITE_GPIO.PROTOCOL {AXI4LITE} \
+  CONFIG.AXI_LITE_GPIO.READ_WRITE_MODE {READ_WRITE} \
+  CONFIG.AXI_LITE_GPIO.RUSER_BITS_PER_BYTE {0} \
+  CONFIG.AXI_LITE_GPIO.RUSER_WIDTH {0} \
+  CONFIG.AXI_LITE_GPIO.SUPPORTS_NARROW_BURST {0} \
+  CONFIG.AXI_LITE_GPIO.WUSER_BITS_PER_BYTE {0} \
+  CONFIG.AXI_LITE_GPIO.WUSER_WIDTH {0} \
+  CONFIG.AXI_LITE_GPIO_BASEADDR {0xFFFFFFFF} \
+  CONFIG.AXI_LITE_GPIO_HIGHADDR {0x00000000} \
+  CONFIG.CLK.S_AXI_ACLK.ASSOCIATED_BUSIF {AXI_LITE_GPIO} \
+  CONFIG.CLK.S_AXI_ACLK.ASSOCIATED_PORT {} \
+  CONFIG.CLK.S_AXI_ACLK.ASSOCIATED_RESET {s_axi_aresetn} \
+  CONFIG.CLK.S_AXI_ACLK.CLK_DOMAIN {Coraz7_processing_system7_0_0_FCLK_CLK0} \
+  CONFIG.CLK.S_AXI_ACLK.FREQ_HZ {50000000} \
+  CONFIG.CLK.S_AXI_ACLK.FREQ_TOLERANCE_HZ {0} \
+  CONFIG.CLK.S_AXI_ACLK.INSERT_VIP {0} \
+  CONFIG.CLK.S_AXI_ACLK.PHASE {0.0} \
+  CONFIG.Component_Name {Coraz7_PmodGPIO_0_1} \
+  CONFIG.PMOD {jb} \
+  CONFIG.Pmod_out.BOARD.ASSOCIATED_PARAM {PMOD} \
+  CONFIG.Pmod_out.BUSIF.BOARD_INTERFACE {Custom} \
+  CONFIG.RST.S_AXI_ARESETN.INSERT_VIP {0} \
+  CONFIG.RST.S_AXI_ARESETN.POLARITY {ACTIVE_LOW} \
+  CONFIG.USE_BOARD_FLOW {true} " [get_ips Coraz7_PmodGPIO_0_1]
+
+
+
+
+
+
+
+Copyright 1986-2022 Xilinx, Inc. All Rights Reserved. Copyright 2022-2026 Advanced Micro Devices, Inc. All Rights Reserved.
+---------------------------------------------------------------------------------------------------------------------------------------------
+| Tool Version : Vivado v.2026.1 (win64) Build 6511674 Tue Jun 16 11:02:23 MDT 2026
+| Date         : Tue Jul 21 14:00:49 2026
+| Host         : LuisDesktop running 64-bit major release  (build 9200)
+| Command      : upgrade_ip
+| Device       : xc7z007sclg400-1
+---------------------------------------------------------------------------------------------------------------------------------------------
+
+Upgrade Log for IP 'Coraz7_PmodGPIO_0_0'
+
+1. Summary
+----------
+
+CAUTION (success, with warnings) in the update of Coraz7_PmodGPIO_0_0 (digilentinc.com:IP:PmodGPIO:1.0 (Rev. 10)) to current project options.
+
+After upgrade, an IP may have parameter differences compared to the original customization. Please review the parameters within the IP customization GUI to ensure proper functionality.
+
+2. Customization warnings
+-------------------------
+
+The normal upgrade process failed due to validation failures in the given configuration. Attempting partial upgrade to set as many user parameters as possible. Please check the parameters whose values were not applied.
+
+Unable to set the value 'ja' on parameter 'Pmod' due to the following failure - 
+Value 'ja' is out of the range for parameter 'Pmod(PMOD)' for BD Cell 'Coraz7_PmodGPIO_0_0' . Valid values are - Custom
+. Restoring to an old valid value of 'Custom'
+
+
+3. Debug Commands
+-----------------
+
+  The following debug information can be passed to Vivado as Tcl commands,
+in order to validate or debug the output of the upgrade flow.
+  You may consult any warnings from within this upgrade, and alter or remove
+the configuration parameter(s) which caused the warning; then execute the Tcl
+commands, and use the IP Customization GUI to verify the IP configuration.
+
+create_ip -vlnv digilentinc.com:IP:PmodGPIO:1.0 -user_name Coraz7_PmodGPIO_0_0
+set_property -dict "\
+  CONFIG.AXI_LITE_GPIO.ADDR_WIDTH {9} \
+  CONFIG.AXI_LITE_GPIO.ARUSER_WIDTH {0} \
+  CONFIG.AXI_LITE_GPIO.AWUSER_WIDTH {0} \
+  CONFIG.AXI_LITE_GPIO.BUSER_WIDTH {0} \
+  CONFIG.AXI_LITE_GPIO.CLK_DOMAIN {Coraz7_processing_system7_0_0_FCLK_CLK0} \
+  CONFIG.AXI_LITE_GPIO.DATA_WIDTH {32} \
+  CONFIG.AXI_LITE_GPIO.FREQ_HZ {50000000} \
+  CONFIG.AXI_LITE_GPIO.HAS_BRESP {1} \
+  CONFIG.AXI_LITE_GPIO.HAS_BURST {0} \
+  CONFIG.AXI_LITE_GPIO.HAS_CACHE {0} \
+  CONFIG.AXI_LITE_GPIO.HAS_LOCK {0} \
+  CONFIG.AXI_LITE_GPIO.HAS_PROT {0} \
+  CONFIG.AXI_LITE_GPIO.HAS_QOS {0} \
+  CONFIG.AXI_LITE_GPIO.HAS_REGION {0} \
+  CONFIG.AXI_LITE_GPIO.HAS_RRESP {1} \
+  CONFIG.AXI_LITE_GPIO.HAS_WSTRB {1} \
+  CONFIG.AXI_LITE_GPIO.ID_WIDTH {0} \
+  CONFIG.AXI_LITE_GPIO.INSERT_VIP {0} \
+  CONFIG.AXI_LITE_GPIO.MAX_BURST_LENGTH {1} \
+  CONFIG.AXI_LITE_GPIO.NUM_READ_OUTSTANDING {1} \
+  CONFIG.AXI_LITE_GPIO.NUM_READ_THREADS {1} \
+  CONFIG.AXI_LITE_GPIO.NUM_WRITE_OUTSTANDING {1} \
+  CONFIG.AXI_LITE_GPIO.NUM_WRITE_THREADS {1} \
+  CONFIG.AXI_LITE_GPIO.PHASE {0.0} \
+  CONFIG.AXI_LITE_GPIO.PROTOCOL {AXI4LITE} \
+  CONFIG.AXI_LITE_GPIO.READ_WRITE_MODE {READ_WRITE} \
+  CONFIG.AXI_LITE_GPIO.RUSER_BITS_PER_BYTE {0} \
+  CONFIG.AXI_LITE_GPIO.RUSER_WIDTH {0} \
+  CONFIG.AXI_LITE_GPIO.SUPPORTS_NARROW_BURST {0} \
+  CONFIG.AXI_LITE_GPIO.WUSER_BITS_PER_BYTE {0} \
+  CONFIG.AXI_LITE_GPIO.WUSER_WIDTH {0} \
+  CONFIG.AXI_LITE_GPIO_BASEADDR {0xFFFFFFFF} \
+  CONFIG.AXI_LITE_GPIO_HIGHADDR {0x00000000} \
+  CONFIG.CLK.S_AXI_ACLK.ASSOCIATED_BUSIF {AXI_LITE_GPIO} \
+  CONFIG.CLK.S_AXI_ACLK.ASSOCIATED_PORT {} \
+  CONFIG.CLK.S_AXI_ACLK.ASSOCIATED_RESET {s_axi_aresetn} \
+  CONFIG.CLK.S_AXI_ACLK.CLK_DOMAIN {Coraz7_processing_system7_0_0_FCLK_CLK0} \
+  CONFIG.CLK.S_AXI_ACLK.FREQ_HZ {50000000} \
+  CONFIG.CLK.S_AXI_ACLK.FREQ_TOLERANCE_HZ {0} \
+  CONFIG.CLK.S_AXI_ACLK.INSERT_VIP {0} \
+  CONFIG.CLK.S_AXI_ACLK.PHASE {0.0} \
+  CONFIG.Component_Name {Coraz7_PmodGPIO_0_0} \
+  CONFIG.PMOD {ja} \
+  CONFIG.Pmod_out.BOARD.ASSOCIATED_PARAM {PMOD} \
+  CONFIG.Pmod_out.BUSIF.BOARD_INTERFACE {Custom} \
+  CONFIG.RST.S_AXI_ARESETN.INSERT_VIP {0} \
+  CONFIG.RST.S_AXI_ARESETN.POLARITY {ACTIVE_LOW} \
+  CONFIG.USE_BOARD_FLOW {true} " [get_ips Coraz7_PmodGPIO_0_0]
+
+
+
+
+
+
+
+Copyright 1986-2022 Xilinx, Inc. All Rights Reserved. Copyright 2022-2025 Advanced Micro Devices, Inc. All Rights Reserved.
+---------------------------------------------------------------------------------------------------------------------------------------------
+| Tool Version : Vivado v.2025.2 (win64) Build 6299465 Fri Nov 14 19:35:11 GMT 2025
+| Date         : Mon Mar  2 10:52:18 2026
+| Host         : schoolLaptop running 64-bit major release  (build 9200)
+| Command      : upgrade_ip
+| Device       : xc7z007sclg400-1
+---------------------------------------------------------------------------------------------------------------------------------------------
+
+Upgrade Log for IP 'Coraz7_smartconnect_0_0'
+
+1. Summary
+----------
+
+SUCCESS in the upgrade of Coraz7_smartconnect_0_0 (xilinx.com:ip:smartconnect:1.0) from (Rev. 27) to (Rev. 28)
+
+After upgrade, an IP may have parameter and port differences compared to the original customization. Please review the parameters within the IP customization GUI to ensure proper functionality. Also, please review the updated IP instantiation template to ensure proper connectivity, and update your design if required.
+
+2. Connection and Interface Information
+---------------------------------------
+
+Connection and Interface information can not be compared for deferred elaboration IPs.
+Coraz7_smartconnect_0_0 may have connection or interface changes.
+
+
+
+
+
+
+
+Copyright 1986-2022 Xilinx, Inc. All Rights Reserved. Copyright 2022-2025 Advanced Micro Devices, Inc. All Rights Reserved.
+---------------------------------------------------------------------------------------------------------------------------------------------
+| Tool Version : Vivado v.2025.2 (win64) Build 6299465 Fri Nov 14 19:35:11 GMT 2025
+| Date         : Mon Mar  2 10:52:18 2026
+| Host         : schoolLaptop running 64-bit major release  (build 9200)
+| Command      : upgrade_ip
+| Device       : xc7z007sclg400-1
+---------------------------------------------------------------------------------------------------------------------------------------------
+
+Upgrade Log for IP 'Coraz7_processing_system7_0_0'
+
+1. Summary
+----------
+
+SUCCESS in the upgrade of Coraz7_processing_system7_0_0 (xilinx.com:ip:processing_system7:5.5) from (Rev. 7) to (Rev. 8)
+
+2. Upgrade messages
+-------------------
+
+WARNING: upgrade cannot add parameter PCW_TRACE_INTERNAL_WIDTH with default value 32 : a parameter called PCW_TRACE_INTERNAL_WIDTH already exists in processing_system7_v5_5
+WARNING: upgrade cannot add parameter PCW_USE_AXI_NONSECURE with default value 0 : a parameter called PCW_USE_AXI_NONSECURE already exists in processing_system7_v5_5
+WARNING: upgrade cannot add parameter PCW_EN_PTP_ENET0 with default value 1 : a parameter called PCW_EN_PTP_ENET0 already exists in processing_system7_v5_5
+WARNING: upgrade cannot add parameter PCW_EN_PTP_ENET0 with default value 1 : a parameter called PCW_EN_PTP_ENET0 already exists in processing_system7_v5_5
+WARNING: upgrade cannot add parameter PCW_GP0_NUM_WRITE_THREADS with default value 4 : a parameter called PCW_GP0_NUM_WRITE_THREADS already exists in processing_system7_v5_5
+WARNING: upgrade cannot add parameter PCW_GP0_NUM_READ_THREADS with default value 4 : a parameter called PCW_GP0_NUM_READ_THREADS already exists in processing_system7_v5_5
+WARNING: upgrade cannot add parameter PCW_GP1_NUM_WRITE_THREADS with default value 4 : a parameter called PCW_GP1_NUM_WRITE_THREADS already exists in processing_system7_v5_5
+WARNING: upgrade cannot add parameter PCW_GP1_NUM_READ_THREADS with default value 4 : a parameter called PCW_GP1_NUM_READ_THREADS already exists in processing_system7_v5_5
+WARNING: upgrade cannot add parameter PCW_GP0_EN_MODIFIABLE_TXN with default value 0 : a parameter called PCW_GP0_EN_MODIFIABLE_TXN already exists in processing_system7_v5_5
+WARNING: upgrade cannot add parameter PCW_GP1_EN_MODIFIABLE_TXN with default value 0 : a parameter called PCW_GP1_EN_MODIFIABLE_TXN already exists in processing_system7_v5_5
+
+
+
+
+
+
+Copyright 1986-2022 Xilinx, Inc. All Rights Reserved. Copyright 2022-2025 Advanced Micro Devices, Inc. All Rights Reserved.
+---------------------------------------------------------------------------------------------------------------------------------------------
+| Tool Version : Vivado v.2025.2 (win64) Build 6299465 Fri Nov 14 19:35:11 GMT 2025
+| Date         : Mon Mar  2 10:52:18 2026
+| Host         : schoolLaptop running 64-bit major release  (build 9200)
+| Command      : upgrade_ip
+| Device       : xc7z007sclg400-1
+---------------------------------------------------------------------------------------------------------------------------------------------
+
+Upgrade Log for IP 'Coraz7_blk_mem_gen_0_0'
+
+1. Summary
+----------
+
+SUCCESS in the upgrade of Coraz7_blk_mem_gen_0_0 (xilinx.com:ip:blk_mem_gen:8.4) from (Rev. 11) to (Rev. 12)
+
+
+
+
+
+
+Copyright 1986-2022 Xilinx, Inc. All Rights Reserved. Copyright 2022-2025 Advanced Micro Devices, Inc. All Rights Reserved.
+---------------------------------------------------------------------------------------------------------------------------------------------
+| Tool Version : Vivado v.2025.2 (win64) Build 6299465 Fri Nov 14 19:35:11 GMT 2025
+| Date         : Mon Mar  2 10:52:18 2026
+| Host         : schoolLaptop running 64-bit major release  (build 9200)
+| Command      : upgrade_ip
+| Device       : xc7z007sclg400-1
+---------------------------------------------------------------------------------------------------------------------------------------------
+
+Upgrade Log for IP 'Coraz7_axi_vip_0_0'
+
+1. Summary
+----------
+
+SUCCESS in the upgrade of Coraz7_axi_vip_0_0 (xilinx.com:ip:axi_vip:1.1) from (Rev. 21) to (Rev. 22)
+
+
+
+
+
+
+Copyright 1986-2022 Xilinx, Inc. All Rights Reserved. Copyright 2022-2025 Advanced Micro Devices, Inc. All Rights Reserved.
+---------------------------------------------------------------------------------------------------------------------------------------------
+| Tool Version : Vivado v.2025.2 (win64) Build 6299465 Fri Nov 14 19:35:11 GMT 2025
+| Date         : Mon Mar  2 10:52:18 2026
+| Host         : schoolLaptop running 64-bit major release  (build 9200)
+| Command      : upgrade_ip
+| Device       : xc7z007sclg400-1
+---------------------------------------------------------------------------------------------------------------------------------------------
+
+Upgrade Log for IP 'Coraz7_axi_quad_spi_0_1'
+
+1. Summary
+----------
+
+SUCCESS in the upgrade of Coraz7_axi_quad_spi_0_1 (xilinx.com:ip:axi_quad_spi:3.2) from (Rev. 34) to (Rev. 35)
+
+
+
+
+
+
+Copyright 1986-2022 Xilinx, Inc. All Rights Reserved. Copyright 2022-2025 Advanced Micro Devices, Inc. All Rights Reserved.
+---------------------------------------------------------------------------------------------------------------------------------------------
+| Tool Version : Vivado v.2025.2 (win64) Build 6299465 Fri Nov 14 19:35:11 GMT 2025
+| Date         : Mon Mar  2 10:52:18 2026
+| Host         : schoolLaptop running 64-bit major release  (build 9200)
+| Command      : upgrade_ip
+| Device       : xc7z007sclg400-1
+---------------------------------------------------------------------------------------------------------------------------------------------
+
+Upgrade Log for IP 'Coraz7_axi_quad_spi_0_0'
+
+1. Summary
+----------
+
+SUCCESS in the upgrade of Coraz7_axi_quad_spi_0_0 (xilinx.com:ip:axi_quad_spi:3.2) from (Rev. 34) to (Rev. 35)
+
+
+
+
+
+
+Copyright 1986-2022 Xilinx, Inc. All Rights Reserved. Copyright 2022-2025 Advanced Micro Devices, Inc. All Rights Reserved.
+---------------------------------------------------------------------------------------------------------------------------------------------
+| Tool Version : Vivado v.2025.2 (win64) Build 6299465 Fri Nov 14 19:35:11 GMT 2025
+| Date         : Mon Dec  8 19:35:04 2025
+| Host         : schoolLaptop running 64-bit major release  (build 9200)
+| Command      : upgrade_ip
+| Device       : xc7z007sclg400-1
+---------------------------------------------------------------------------------------------------------------------------------------------
+
+Upgrade Log for IP 'Coraz7_smartconnect_0_0'
+
+1. Summary
+----------
+
+SUCCESS in the upgrade of Coraz7_smartconnect_0_0 (xilinx.com:ip:smartconnect:1.0) from (Rev. 27) to (Rev. 28)
+
+After upgrade, an IP may have parameter and port differences compared to the original customization. Please review the parameters within the IP customization GUI to ensure proper functionality. Also, please review the updated IP instantiation template to ensure proper connectivity, and update your design if required.
+
+2. Connection and Interface Information
+---------------------------------------
+
+Connection and Interface information can not be compared for deferred elaboration IPs.
+Coraz7_smartconnect_0_0 may have connection or interface changes.
+
+
+
+
+
+
+
+Copyright 1986-2022 Xilinx, Inc. All Rights Reserved. Copyright 2022-2025 Advanced Micro Devices, Inc. All Rights Reserved.
+---------------------------------------------------------------------------------------------------------------------------------------------
+| Tool Version : Vivado v.2025.2 (win64) Build 6299465 Fri Nov 14 19:35:11 GMT 2025
+| Date         : Mon Dec  8 19:35:04 2025
+| Host         : schoolLaptop running 64-bit major release  (build 9200)
+| Command      : upgrade_ip
+| Device       : xc7z007sclg400-1
+---------------------------------------------------------------------------------------------------------------------------------------------
+
+Upgrade Log for IP 'Coraz7_processing_system7_0_0'
+
+1. Summary
+----------
+
+SUCCESS in the upgrade of Coraz7_processing_system7_0_0 (xilinx.com:ip:processing_system7:5.5) from (Rev. 7) to (Rev. 8)
+
+2. Upgrade messages
+-------------------
+
+WARNING: upgrade cannot add parameter PCW_TRACE_INTERNAL_WIDTH with default value 32 : a parameter called PCW_TRACE_INTERNAL_WIDTH already exists in processing_system7_v5_5
+WARNING: upgrade cannot add parameter PCW_USE_AXI_NONSECURE with default value 0 : a parameter called PCW_USE_AXI_NONSECURE already exists in processing_system7_v5_5
+WARNING: upgrade cannot add parameter PCW_EN_PTP_ENET0 with default value 1 : a parameter called PCW_EN_PTP_ENET0 already exists in processing_system7_v5_5
+WARNING: upgrade cannot add parameter PCW_EN_PTP_ENET0 with default value 1 : a parameter called PCW_EN_PTP_ENET0 already exists in processing_system7_v5_5
+WARNING: upgrade cannot add parameter PCW_GP0_NUM_WRITE_THREADS with default value 4 : a parameter called PCW_GP0_NUM_WRITE_THREADS already exists in processing_system7_v5_5
+WARNING: upgrade cannot add parameter PCW_GP0_NUM_READ_THREADS with default value 4 : a parameter called PCW_GP0_NUM_READ_THREADS already exists in processing_system7_v5_5
+WARNING: upgrade cannot add parameter PCW_GP1_NUM_WRITE_THREADS with default value 4 : a parameter called PCW_GP1_NUM_WRITE_THREADS already exists in processing_system7_v5_5
+WARNING: upgrade cannot add parameter PCW_GP1_NUM_READ_THREADS with default value 4 : a parameter called PCW_GP1_NUM_READ_THREADS already exists in processing_system7_v5_5
+WARNING: upgrade cannot add parameter PCW_GP0_EN_MODIFIABLE_TXN with default value 0 : a parameter called PCW_GP0_EN_MODIFIABLE_TXN already exists in processing_system7_v5_5
+WARNING: upgrade cannot add parameter PCW_GP1_EN_MODIFIABLE_TXN with default value 0 : a parameter called PCW_GP1_EN_MODIFIABLE_TXN already exists in processing_system7_v5_5
+
+
+
+
+
+
+Copyright 1986-2022 Xilinx, Inc. All Rights Reserved. Copyright 2022-2025 Advanced Micro Devices, Inc. All Rights Reserved.
+---------------------------------------------------------------------------------------------------------------------------------------------
+| Tool Version : Vivado v.2025.2 (win64) Build 6299465 Fri Nov 14 19:35:11 GMT 2025
+| Date         : Mon Dec  8 19:35:04 2025
+| Host         : schoolLaptop running 64-bit major release  (build 9200)
+| Command      : upgrade_ip
+| Device       : xc7z007sclg400-1
+---------------------------------------------------------------------------------------------------------------------------------------------
+
+Upgrade Log for IP 'Coraz7_blk_mem_gen_0_0'
+
+1. Summary
+----------
+
+SUCCESS in the upgrade of Coraz7_blk_mem_gen_0_0 (xilinx.com:ip:blk_mem_gen:8.4) from (Rev. 11) to (Rev. 12)
+
+
+
+
+
+
+Copyright 1986-2022 Xilinx, Inc. All Rights Reserved. Copyright 2022-2025 Advanced Micro Devices, Inc. All Rights Reserved.
+---------------------------------------------------------------------------------------------------------------------------------------------
+| Tool Version : Vivado v.2025.2 (win64) Build 6299465 Fri Nov 14 19:35:11 GMT 2025
+| Date         : Mon Dec  8 19:35:04 2025
+| Host         : schoolLaptop running 64-bit major release  (build 9200)
+| Command      : upgrade_ip
+| Device       : xc7z007sclg400-1
+---------------------------------------------------------------------------------------------------------------------------------------------
+
+Upgrade Log for IP 'Coraz7_axi_vip_0_0'
+
+1. Summary
+----------
+
+SUCCESS in the upgrade of Coraz7_axi_vip_0_0 (xilinx.com:ip:axi_vip:1.1) from (Rev. 21) to (Rev. 22)
+
+
+
+
+
+
+Copyright 1986-2022 Xilinx, Inc. All Rights Reserved. Copyright 2022-2025 Advanced Micro Devices, Inc. All Rights Reserved.
+---------------------------------------------------------------------------------------------------------------------------------------------
+| Tool Version : Vivado v.2025.2 (win64) Build 6299465 Fri Nov 14 19:35:11 GMT 2025
+| Date         : Mon Dec  8 19:35:04 2025
+| Host         : schoolLaptop running 64-bit major release  (build 9200)
+| Command      : upgrade_ip
+| Device       : xc7z007sclg400-1
+---------------------------------------------------------------------------------------------------------------------------------------------
+
+Upgrade Log for IP 'Coraz7_axi_quad_spi_0_1'
+
+1. Summary
+----------
+
+SUCCESS in the upgrade of Coraz7_axi_quad_spi_0_1 (xilinx.com:ip:axi_quad_spi:3.2) from (Rev. 34) to (Rev. 35)
+
+
+
+
+
+
+Copyright 1986-2022 Xilinx, Inc. All Rights Reserved. Copyright 2022-2025 Advanced Micro Devices, Inc. All Rights Reserved.
+---------------------------------------------------------------------------------------------------------------------------------------------
+| Tool Version : Vivado v.2025.2 (win64) Build 6299465 Fri Nov 14 19:35:11 GMT 2025
+| Date         : Mon Dec  8 19:35:04 2025
+| Host         : schoolLaptop running 64-bit major release  (build 9200)
+| Command      : upgrade_ip
+| Device       : xc7z007sclg400-1
+---------------------------------------------------------------------------------------------------------------------------------------------
+
+Upgrade Log for IP 'Coraz7_axi_quad_spi_0_0'
+
+1. Summary
+----------
+
+SUCCESS in the upgrade of Coraz7_axi_quad_spi_0_0 (xilinx.com:ip:axi_quad_spi:3.2) from (Rev. 34) to (Rev. 35)
+

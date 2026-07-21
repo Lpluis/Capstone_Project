@@ -1,0 +1,477 @@
+Vivado Simulator v2026.1
+Copyright 1986-2022 Xilinx, Inc. All Rights Reserved.
+Copyright 2022-2026 Advanced Micro Devices, Inc. All Rights Reserved.
+Running: C:/AMDDesignTools/2026.1/Vivado/bin/unwrapped/win64.o/xelab.exe --incr --debug typical --relax --mt 2 -L xil_defaultlib -L axi_infrastructure_v1_1_0 -L axi_vip_v1_1_23 -L processing_system7_vip_v1_0_25 -L proc_sys_reset_v5_0_17 -L smartconnect_v1_0 -L axi_register_slice_v2_1_37 -L axi_lite_ipif_v3_1_0 -L interrupt_control_v3_2_0 -L axi_iic_v2_1_12 -L dist_mem_gen_v8_0_17 -L axi_quad_spi_v3_2_36 -L axi_gpio_v2_0_38 -L xlslice_v1_0_5 -L xlconcat_v2_1_7 -L uvm -L xilinx_vip -L unisims_ver -L unimacro_ver -L secureip -L xpm --snapshot tb_Coraz7_behav xil_defaultlib.tb_Coraz7 xil_defaultlib.glbl -log elaborate.log 
+INFO: [XSIM 43-3493] Using 2 slave threads.
+Starting static elaboration
+Pass Through NonSizing Optimizer
+WARNING: [VRFC 10-3091] actual bit length 128 differs from formal bit length 64 for port 'WR_DATA_STRB' [/scratch/proj/custbuilds/SWIP/2026.1_0616_1700/infra/XSIM/lin/.cxl.ip/incl/processing_system7_vip_v1_0_25_axi_gp.v:208]
+WARNING: [VRFC 10-3091] actual bit length 12 differs from formal bit length 6 for port 'm_axi_bid' [/wrk/ci/prod/2026.1/sw/continuous/3336/output/customer/vivado/data/ip/xilinx/processing_system7_vip_v1_0/hdl/processing_system7_vip_v1_0_vl_rfs.sv:5546]
+WARNING: [VRFC 10-3091] actual bit length 12 differs from formal bit length 6 for port 'm_axi_rid' [/wrk/ci/prod/2026.1/sw/continuous/3336/output/customer/vivado/data/ip/xilinx/processing_system7_vip_v1_0/hdl/processing_system7_vip_v1_0_vl_rfs.sv:5564]
+WARNING: [VRFC 10-3091] actual bit length 128 differs from formal bit length 64 for port 'WR_DATA_STRB' [/scratch/proj/custbuilds/SWIP/2026.1_0616_1700/infra/XSIM/lin/.cxl.ip/incl/processing_system7_vip_v1_0_25_axi_gp.v:292]
+WARNING: [VRFC 10-3091] actual bit length 8 differs from formal bit length 9 for port 'WR_BYTES' [/scratch/proj/custbuilds/SWIP/2026.1_0616_1700/infra/XSIM/lin/.cxl.ip/incl/processing_system7_vip_v1_0_25_axi_hp.v:80]
+WARNING: [VRFC 10-3091] actual bit length 8 differs from formal bit length 9 for port 'RD_BYTES' [/scratch/proj/custbuilds/SWIP/2026.1_0616_1700/infra/XSIM/lin/.cxl.ip/incl/processing_system7_vip_v1_0_25_axi_hp.v:89]
+WARNING: [VRFC 10-3091] actual bit length 12 differs from formal bit length 6 for port 'm_axi_bid' [/wrk/ci/prod/2026.1/sw/continuous/3336/output/customer/vivado/data/ip/xilinx/processing_system7_vip_v1_0/hdl/processing_system7_vip_v1_0_vl_rfs.sv:10256]
+WARNING: [VRFC 10-3091] actual bit length 12 differs from formal bit length 6 for port 'm_axi_rid' [/wrk/ci/prod/2026.1/sw/continuous/3336/output/customer/vivado/data/ip/xilinx/processing_system7_vip_v1_0/hdl/processing_system7_vip_v1_0_vl_rfs.sv:10274]
+WARNING: [VRFC 10-3091] actual bit length 32 differs from formal bit length 64 for port 'm_axi_rdata' [/wrk/ci/prod/2026.1/sw/continuous/3336/output/customer/vivado/data/ip/xilinx/processing_system7_vip_v1_0/hdl/processing_system7_vip_v1_0_vl_rfs.sv:10275]
+WARNING: [VRFC 10-3091] actual bit length 8 differs from formal bit length 9 for port 'WR_BYTES' [/scratch/proj/custbuilds/SWIP/2026.1_0616_1700/infra/XSIM/lin/.cxl.ip/incl/processing_system7_vip_v1_0_25_axi_hp.v:165]
+WARNING: [VRFC 10-3091] actual bit length 8 differs from formal bit length 9 for port 'RD_BYTES' [/scratch/proj/custbuilds/SWIP/2026.1_0616_1700/infra/XSIM/lin/.cxl.ip/incl/processing_system7_vip_v1_0_25_axi_hp.v:174]
+WARNING: [VRFC 10-3091] actual bit length 8 differs from formal bit length 9 for port 'WR_BYTES' [/scratch/proj/custbuilds/SWIP/2026.1_0616_1700/infra/XSIM/lin/.cxl.ip/incl/processing_system7_vip_v1_0_25_axi_hp.v:251]
+WARNING: [VRFC 10-3091] actual bit length 8 differs from formal bit length 9 for port 'RD_BYTES' [/scratch/proj/custbuilds/SWIP/2026.1_0616_1700/infra/XSIM/lin/.cxl.ip/incl/processing_system7_vip_v1_0_25_axi_hp.v:260]
+WARNING: [VRFC 10-3091] actual bit length 8 differs from formal bit length 9 for port 'WR_BYTES' [/scratch/proj/custbuilds/SWIP/2026.1_0616_1700/infra/XSIM/lin/.cxl.ip/incl/processing_system7_vip_v1_0_25_axi_hp.v:337]
+WARNING: [VRFC 10-3091] actual bit length 8 differs from formal bit length 9 for port 'RD_BYTES' [/scratch/proj/custbuilds/SWIP/2026.1_0616_1700/infra/XSIM/lin/.cxl.ip/incl/processing_system7_vip_v1_0_25_axi_hp.v:346]
+WARNING: [VRFC 10-3091] actual bit length 12 differs from formal bit length 3 for port 'm_axi_bid' [/wrk/ci/prod/2026.1/sw/continuous/3336/output/customer/vivado/data/ip/xilinx/processing_system7_vip_v1_0/hdl/processing_system7_vip_v1_0_vl_rfs.sv:7157]
+WARNING: [VRFC 10-3091] actual bit length 12 differs from formal bit length 3 for port 'm_axi_rid' [/wrk/ci/prod/2026.1/sw/continuous/3336/output/customer/vivado/data/ip/xilinx/processing_system7_vip_v1_0/hdl/processing_system7_vip_v1_0_vl_rfs.sv:7175]
+WARNING: [VRFC 10-3091] actual bit length 32 differs from formal bit length 64 for port 'm_axi_rdata' [/wrk/ci/prod/2026.1/sw/continuous/3336/output/customer/vivado/data/ip/xilinx/processing_system7_vip_v1_0/hdl/processing_system7_vip_v1_0_vl_rfs.sv:7176]
+WARNING: [VRFC 10-5021] port 'btns_2bits_tri_i' is not connected on this instance [D:/Git/Capstone_Project/MasterXSA.srcs/sim_1/imports/new/testbench.sv:18]
+WARNING: [VRFC 10-3823] variable 'complete' might have multiple concurrent drivers [D:/Git/Capstone_Project/MasterXSA.srcs/sim_1/imports/new/testbench.sv:22]
+WARNING: [VRFC 10-3823] variable 'complete' might have multiple concurrent drivers [D:/Git/Capstone_Project/MasterXSA.srcs/sim_1/imports/new/testbench.sv:24]
+WARNING: [VRFC 10-3823] variable 'complete' might have multiple concurrent drivers [D:/Git/Capstone_Project/MasterXSA.srcs/sim_1/imports/new/testbench.sv:26]
+WARNING: [VRFC 10-3823] variable 'complete' might have multiple concurrent drivers [D:/Git/Capstone_Project/MasterXSA.srcs/sim_1/imports/new/testbench.sv:28]
+WARNING: [VRFC 10-3823] variable 'complete' might have multiple concurrent drivers [D:/Git/Capstone_Project/MasterXSA.srcs/sim_1/imports/new/testbench.sv:30]
+WARNING: [VRFC 10-3823] variable 'complete' might have multiple concurrent drivers [D:/Git/Capstone_Project/MasterXSA.srcs/sim_1/imports/new/testbench.sv:32]
+WARNING: [VRFC 10-3823] variable 'complete' might have multiple concurrent drivers [D:/Git/Capstone_Project/MasterXSA.srcs/sim_1/imports/new/testbench.sv:34]
+WARNING: [VRFC 10-5021] port 'iic2intc_irpt' is not connected on this instance [D:/Git/Capstone_Project/MasterXSA.ip_user_files/bd/Coraz7/sim/Coraz7.v:594]
+WARNING: [VRFC 10-5021] port 'ip2intc_irpt' is not connected on this instance [D:/Git/Capstone_Project/MasterXSA.ip_user_files/bd/Coraz7/sim/Coraz7.v:775]
+WARNING: [VRFC 10-5021] port 'io0_t' is not connected on this instance [D:/Git/Capstone_Project/MasterXSA.ip_user_files/bd/Coraz7/sim/Coraz7.v:801]
+WARNING: [VRFC 10-5021] port 'ip2intc_irpt' is not connected on this instance [D:/Git/Capstone_Project/MasterXSA.ip_user_files/bd/Coraz7/sim/Coraz7.v:829]
+WARNING: [VRFC 10-5021] port 'mb_reset' is not connected on this instance [D:/Git/Capstone_Project/MasterXSA.ip_user_files/bd/Coraz7/sim/Coraz7.v:898]
+WARNING: [VRFC 10-5021] port 'ENET0_GMII_RXD' is not connected on this instance [D:/Git/Capstone_Project/MasterXSA.ip_user_files/bd/Coraz7/ip/Coraz7_processing_system7_0_0/sim/Coraz7_processing_system7_0_0.v:191]
+WARNING: [VRFC 10-3129] assignment to input 'wr_dv_ocm_gp0' [/wrk/ci/prod/2026.1/sw/continuous/3336/output/customer/vivado/data/ip/xilinx/processing_system7_vip_v1_0/hdl/processing_system7_vip_v1_0_vl_rfs.sv:4372]
+WARNING: [VRFC 10-3129] assignment to input 'wr_dv_ddr_gp0' [/wrk/ci/prod/2026.1/sw/continuous/3336/output/customer/vivado/data/ip/xilinx/processing_system7_vip_v1_0/hdl/processing_system7_vip_v1_0_vl_rfs.sv:4373]
+WARNING: [VRFC 10-3129] assignment to input 'wr_dv_ocm_gp1' [/wrk/ci/prod/2026.1/sw/continuous/3336/output/customer/vivado/data/ip/xilinx/processing_system7_vip_v1_0/hdl/processing_system7_vip_v1_0_vl_rfs.sv:4394]
+WARNING: [VRFC 10-3129] assignment to input 'wr_dv_ddr_gp1' [/wrk/ci/prod/2026.1/sw/continuous/3336/output/customer/vivado/data/ip/xilinx/processing_system7_vip_v1_0/hdl/processing_system7_vip_v1_0_vl_rfs.sv:4395]
+WARNING: [VRFC 10-3129] assignment to input 'wr_dv_ddr_hp0' [/wrk/ci/prod/2026.1/sw/continuous/3336/output/customer/vivado/data/ip/xilinx/processing_system7_vip_v1_0/hdl/processing_system7_vip_v1_0_vl_rfs.sv:4465]
+WARNING: [VRFC 10-3129] assignment to input 'wr_dv_ddr_hp1' [/wrk/ci/prod/2026.1/sw/continuous/3336/output/customer/vivado/data/ip/xilinx/processing_system7_vip_v1_0/hdl/processing_system7_vip_v1_0_vl_rfs.sv:4483]
+WARNING: [VRFC 10-3129] assignment to input 'wr_dv_ddr_hp2' [/wrk/ci/prod/2026.1/sw/continuous/3336/output/customer/vivado/data/ip/xilinx/processing_system7_vip_v1_0/hdl/processing_system7_vip_v1_0_vl_rfs.sv:4501]
+WARNING: [VRFC 10-3129] assignment to input 'wr_dv_ddr_hp3' [/wrk/ci/prod/2026.1/sw/continuous/3336/output/customer/vivado/data/ip/xilinx/processing_system7_vip_v1_0/hdl/processing_system7_vip_v1_0_vl_rfs.sv:4519]
+WARNING: [VRFC 10-3129] assignment to input 'ddr_wr_qos' [/wrk/ci/prod/2026.1/sw/continuous/3336/output/customer/vivado/data/ip/xilinx/processing_system7_vip_v1_0/hdl/processing_system7_vip_v1_0_vl_rfs.sv:1253]
+WARNING: [VRFC 10-3129] assignment to input 'ddr_rd_qos' [/wrk/ci/prod/2026.1/sw/continuous/3336/output/customer/vivado/data/ip/xilinx/processing_system7_vip_v1_0/hdl/processing_system7_vip_v1_0_vl_rfs.sv:1276]
+WARNING: [VRFC 10-3129] assignment to input 'ddr_wr_qos' [/wrk/ci/prod/2026.1/sw/continuous/3336/output/customer/vivado/data/ip/xilinx/processing_system7_vip_v1_0/hdl/processing_system7_vip_v1_0_vl_rfs.sv:1091]
+WARNING: [VRFC 10-3129] assignment to input 'ddr_rd_qos' [/wrk/ci/prod/2026.1/sw/continuous/3336/output/customer/vivado/data/ip/xilinx/processing_system7_vip_v1_0/hdl/processing_system7_vip_v1_0_vl_rfs.sv:1115]
+WARNING: [VRFC 10-3027] 'ocm_wr_strb_port0' was previously declared with a different range [/wrk/ci/prod/2026.1/sw/continuous/3336/output/customer/vivado/data/ip/xilinx/processing_system7_vip_v1_0/hdl/processing_system7_vip_v1_0_vl_rfs.sv:3809]
+WARNING: [VRFC 10-5021] port 'mb_reset' is not connected on this instance [D:/Git/Capstone_Project/MasterXSA.ip_user_files/bd/Coraz7/ip/Coraz7_smartconnect_0_0/bd_0/sim/bd_a985.v:4507]
+WARNING: [VRFC 10-2649] an enum variable may only be assigned the same enum typed variable or one of its values [D:/Git/Capstone_Project/MasterXSA.srcs/sim_1/new/GPIO_BTN.sv:87]
+WARNING: [VRFC 10-3705] select index 64 into 'wrp_strb' is out of bounds [/wrk/ci/prod/2026.1/sw/continuous/3336/output/customer/vivado/data/ip/xilinx/processing_system7_vip_v1_0/hdl/processing_system7_vip_v1_0_vl_rfs.sv:6134]
+WARNING: [VRFC 10-3705] select index 128 into 'wrp_strb' is out of bounds [/wrk/ci/prod/2026.1/sw/continuous/3336/output/customer/vivado/data/ip/xilinx/processing_system7_vip_v1_0/hdl/processing_system7_vip_v1_0_vl_rfs.sv:10898]
+WARNING: [VRFC 10-3705] select index 128 into 'wrp_strb' is out of bounds [/wrk/ci/prod/2026.1/sw/continuous/3336/output/customer/vivado/data/ip/xilinx/processing_system7_vip_v1_0/hdl/processing_system7_vip_v1_0_vl_rfs.sv:7772]
+WARNING: [VRFC 10-3705] select index 4 into 'wr_fifo_rd_ptr' is out of bounds [/wrk/ci/prod/2026.1/sw/continuous/3336/output/customer/vivado/data/ip/xilinx/processing_system7_vip_v1_0/hdl/processing_system7_vip_v1_0_vl_rfs.sv:7985]
+WARNING: [VRFC 10-3705] select index 4 into 'ar_cnt' is out of bounds [/wrk/ci/prod/2026.1/sw/continuous/3336/output/customer/vivado/data/ip/xilinx/processing_system7_vip_v1_0/hdl/processing_system7_vip_v1_0_vl_rfs.sv:8124]
+WARNING: [VRFC 10-3705] select index 4 into 'wr_rresp_cnt' is out of bounds [/wrk/ci/prod/2026.1/sw/continuous/3336/output/customer/vivado/data/ip/xilinx/processing_system7_vip_v1_0/hdl/processing_system7_vip_v1_0_vl_rfs.sv:8221]
+WARNING: [VRFC 10-3705] select index 4 into 'rd_fifo_wr_ptr' is out of bounds [/wrk/ci/prod/2026.1/sw/continuous/3336/output/customer/vivado/data/ip/xilinx/processing_system7_vip_v1_0/hdl/processing_system7_vip_v1_0_vl_rfs.sv:8240]
+WARNING: [VRFC 10-3705] select index 4 into 'rd_cnt' is out of bounds [/wrk/ci/prod/2026.1/sw/continuous/3336/output/customer/vivado/data/ip/xilinx/processing_system7_vip_v1_0/hdl/processing_system7_vip_v1_0_vl_rfs.sv:8381]
+WARNING: [VRFC 10-3705] select index 4 into 'rresp_time_cnt' is out of bounds [/wrk/ci/prod/2026.1/sw/continuous/3336/output/customer/vivado/data/ip/xilinx/processing_system7_vip_v1_0/hdl/processing_system7_vip_v1_0_vl_rfs.sv:8386]
+WARNING: [VRFC 10-3705] select index 4 into 'rd_fifo_rd_ptr' is out of bounds [/wrk/ci/prod/2026.1/sw/continuous/3336/output/customer/vivado/data/ip/xilinx/processing_system7_vip_v1_0/hdl/processing_system7_vip_v1_0_vl_rfs.sv:8391]
+WARNING: [VRFC 10-2649] an enum variable may only be assigned the same enum typed variable or one of its values [/wrk/ci/prod/2026.1/sw/continuous/3336/output/customer/vivado/data/xilinx_vip/hdl/axi_vip_pkg.sv:11684]
+Completed static elaboration
+Starting simulation data flow analysis
+Completed simulation data flow analysis
+Time Resolution for simulation is 1ps
+Compiling package std.standard
+Compiling package std.textio
+Compiling package ieee.std_logic_1164
+Compiling package ieee.numeric_std
+Compiling package ieee.std_logic_arith
+Compiling package ieee.std_logic_unsigned
+Compiling package synopsys.attributes
+Compiling package ieee.std_logic_misc
+Compiling package axi_lite_ipif_v3_1_0.ipif_pkg
+Compiling package xpm.vcomponents
+Compiling package axi_iic_v2_1_12.iic_pkg
+Compiling package unisim.vcomponents
+Compiling package ieee.vital_timing
+Compiling package ieee.vital_primitives
+Compiling package unisim.vpkg
+Compiling package ieee.std_logic_signed
+Compiling package xilinx_vip.axi_vip_pkg
+Compiling package xilinx_vip.xil_common_vip_pkg
+Compiling package std.std
+Compiling package smartconnect_v1_0.sc_util_v1_0_4_pkg
+Compiling package xil_defaultlib.Coraz7_axi_vip_0_0_pkg
+Compiling package xil_defaultlib.$unit_Coraz7_axi_vip_0_0_pkg_sv_...
+Compiling architecture imp of entity axi_lite_ipif_v3_1_0.pselect_f [\pselect_f(c_ab=2,c_aw=2,c_bar="...]
+Compiling architecture imp of entity axi_lite_ipif_v3_1_0.pselect_f [\pselect_f(c_ab=2,c_aw=2,c_bar="...]
+Compiling architecture imp of entity axi_lite_ipif_v3_1_0.pselect_f [\pselect_f(c_ab=2,c_aw=2,c_bar="...]
+Compiling architecture imp of entity axi_lite_ipif_v3_1_0.pselect_f [\pselect_f(c_ab=2,c_aw=2,c_bar="...]
+Compiling architecture imp of entity axi_lite_ipif_v3_1_0.address_decoder [\address_decoder(c_bus_awidth=9,...]
+Compiling architecture imp of entity axi_lite_ipif_v3_1_0.slave_attachment [\slave_attachment(c_ard_addr_ran...]
+Compiling architecture imp of entity axi_lite_ipif_v3_1_0.axi_lite_ipif [\axi_lite_ipif(c_s_axi_addr_widt...]
+Compiling module xpm.xpm_cdc_array_single(DEST_SYNC_F...
+Compiling architecture imp of entity axi_gpio_v2_0_38.GPIO_Core [\GPIO_Core(c_aw=9,c_gpio_width=2...]
+Compiling architecture imp of entity axi_gpio_v2_0_38.axi_gpio [\axi_gpio(c_family="zynq",c_gpio...]
+Compiling architecture coraz7_axi_gpio_0_1_arch of entity xil_defaultlib.Coraz7_axi_gpio_0_1 [coraz7_axi_gpio_0_1_default]
+Compiling architecture imp of entity axi_lite_ipif_v3_1_0.pselect_f [\pselect_f(c_ab=3,c_aw=9,c_bar="...]
+Compiling architecture imp of entity axi_lite_ipif_v3_1_0.pselect_f [\pselect_f(c_ab=4,c_aw=4,c_bar="...]
+Compiling architecture imp of entity axi_lite_ipif_v3_1_0.pselect_f [\pselect_f(c_ab=4,c_aw=4,c_bar="...]
+Compiling architecture imp of entity axi_lite_ipif_v3_1_0.pselect_f [\pselect_f(c_ab=4,c_aw=4,c_bar="...]
+Compiling architecture imp of entity axi_lite_ipif_v3_1_0.pselect_f [\pselect_f(c_ab=4,c_aw=4,c_bar="...]
+Compiling architecture imp of entity axi_lite_ipif_v3_1_0.pselect_f [\pselect_f(c_ab=4,c_aw=4,c_bar="...]
+Compiling architecture imp of entity axi_lite_ipif_v3_1_0.pselect_f [\pselect_f(c_ab=4,c_aw=4,c_bar="...]
+Compiling architecture imp of entity axi_lite_ipif_v3_1_0.pselect_f [\pselect_f(c_ab=4,c_aw=4,c_bar="...]
+Compiling architecture imp of entity axi_lite_ipif_v3_1_0.pselect_f [\pselect_f(c_ab=4,c_aw=4,c_bar="...]
+Compiling architecture imp of entity axi_lite_ipif_v3_1_0.pselect_f [\pselect_f(c_ab=4,c_aw=4,c_bar="...]
+Compiling architecture imp of entity axi_lite_ipif_v3_1_0.pselect_f [\pselect_f(c_ab=4,c_aw=4,c_bar="...]
+Compiling architecture imp of entity axi_lite_ipif_v3_1_0.pselect_f [\pselect_f(c_ab=4,c_aw=4,c_bar="...]
+Compiling architecture imp of entity axi_lite_ipif_v3_1_0.pselect_f [\pselect_f(c_ab=4,c_aw=4,c_bar="...]
+Compiling architecture imp of entity axi_lite_ipif_v3_1_0.pselect_f [\pselect_f(c_ab=4,c_aw=4,c_bar="...]
+Compiling architecture imp of entity axi_lite_ipif_v3_1_0.pselect_f [\pselect_f(c_ab=4,c_aw=4,c_bar="...]
+Compiling architecture imp of entity axi_lite_ipif_v3_1_0.pselect_f [\pselect_f(c_ab=4,c_aw=4,c_bar="...]
+Compiling architecture imp of entity axi_lite_ipif_v3_1_0.pselect_f [\pselect_f(c_ab=4,c_aw=4,c_bar="...]
+Compiling architecture imp of entity axi_lite_ipif_v3_1_0.pselect_f [\pselect_f(c_ab=7,c_aw=9,c_bar="...]
+Compiling architecture imp of entity axi_lite_ipif_v3_1_0.pselect_f [\pselect_f(c_ab=1,c_aw=9,c_bar="...]
+Compiling architecture imp of entity axi_lite_ipif_v3_1_0.pselect_f [\pselect_f(c_ab=5,c_aw=5,c_bar="...]
+Compiling architecture imp of entity axi_lite_ipif_v3_1_0.pselect_f [\pselect_f(c_ab=5,c_aw=5,c_bar="...]
+Compiling architecture imp of entity axi_lite_ipif_v3_1_0.pselect_f [\pselect_f(c_ab=5,c_aw=5,c_bar="...]
+Compiling architecture imp of entity axi_lite_ipif_v3_1_0.pselect_f [\pselect_f(c_ab=5,c_aw=5,c_bar="...]
+Compiling architecture imp of entity axi_lite_ipif_v3_1_0.pselect_f [\pselect_f(c_ab=5,c_aw=5,c_bar="...]
+Compiling architecture imp of entity axi_lite_ipif_v3_1_0.pselect_f [\pselect_f(c_ab=5,c_aw=5,c_bar="...]
+Compiling architecture imp of entity axi_lite_ipif_v3_1_0.pselect_f [\pselect_f(c_ab=5,c_aw=5,c_bar="...]
+Compiling architecture imp of entity axi_lite_ipif_v3_1_0.pselect_f [\pselect_f(c_ab=5,c_aw=5,c_bar="...]
+Compiling architecture imp of entity axi_lite_ipif_v3_1_0.pselect_f [\pselect_f(c_ab=5,c_aw=5,c_bar="...]
+Compiling architecture imp of entity axi_lite_ipif_v3_1_0.pselect_f [\pselect_f(c_ab=5,c_aw=5,c_bar="...]
+Compiling architecture imp of entity axi_lite_ipif_v3_1_0.pselect_f [\pselect_f(c_ab=5,c_aw=5,c_bar="...]
+Compiling architecture imp of entity axi_lite_ipif_v3_1_0.pselect_f [\pselect_f(c_ab=5,c_aw=5,c_bar="...]
+Compiling architecture imp of entity axi_lite_ipif_v3_1_0.pselect_f [\pselect_f(c_ab=5,c_aw=5,c_bar="...]
+Compiling architecture imp of entity axi_lite_ipif_v3_1_0.pselect_f [\pselect_f(c_ab=5,c_aw=5,c_bar="...]
+Compiling architecture imp of entity axi_lite_ipif_v3_1_0.pselect_f [\pselect_f(c_ab=5,c_aw=5,c_bar="...]
+Compiling architecture imp of entity axi_lite_ipif_v3_1_0.pselect_f [\pselect_f(c_ab=5,c_aw=5,c_bar="...]
+Compiling architecture imp of entity axi_lite_ipif_v3_1_0.pselect_f [\pselect_f(c_ab=5,c_aw=5,c_bar="...]
+Compiling architecture imp of entity axi_lite_ipif_v3_1_0.pselect_f [\pselect_f(c_ab=5,c_aw=5,c_bar="...]
+Compiling architecture imp of entity axi_lite_ipif_v3_1_0.address_decoder [\address_decoder(c_bus_awidth=9,...]
+Compiling architecture imp of entity axi_lite_ipif_v3_1_0.slave_attachment [\slave_attachment(c_ard_addr_ran...]
+Compiling architecture imp of entity axi_lite_ipif_v3_1_0.axi_lite_ipif [\axi_lite_ipif(c_s_axi_addr_widt...]
+Compiling architecture implementation of entity interrupt_control_v3_2_0.interrupt_control [\interrupt_control(c_num_ce=16,c...]
+Compiling architecture lut4_v of entity unisim.LUT4 [\LUT4(init="1111111111001010")(0...]
+Compiling architecture fdre_v of entity unisim.FDRE [fdre_default]
+Compiling architecture fdrse_v of entity unisim.FDRSE [fdrse_default]
+Compiling architecture implementation of entity axi_iic_v2_1_12.soft_reset [soft_reset_default]
+Compiling architecture rtl of entity axi_iic_v2_1_12.axi_ipif_ssp1 [\axi_ipif_ssp1(c_num_iic_regs=18...]
+Compiling architecture rtl of entity axi_iic_v2_1_12.reg_interface [\reg_interface(c_scl_inertial_de...]
+Compiling module xpm.xpm_cdc_single(DEST_SYNC_FF=4,IN...
+Compiling architecture rtl of entity axi_iic_v2_1_12.debounce [\debounce(c_inertial_delay=0)\]
+Compiling architecture rtl of entity axi_iic_v2_1_12.filter [\filter(scl_inertial_delay=0,sda...]
+Compiling architecture rtl of entity axi_iic_v2_1_12.upcnt_n [upcnt_n_default]
+Compiling architecture rtl of entity axi_iic_v2_1_12.shift8 [shift8_default]
+Compiling architecture rtl of entity axi_iic_v2_1_12.upcnt_n [\upcnt_n(c_size=4)\]
+Compiling architecture rtl of entity axi_iic_v2_1_12.iic_control [\iic_control(c_scl_inertial_dela...]
+Compiling architecture muxcy_v of entity unisim.MUXCY [muxcy_default]
+Compiling architecture muxcy_l_v of entity unisim.MUXCY_L [muxcy_l_default]
+Compiling architecture xorcy_v of entity unisim.XORCY [xorcy_default]
+Compiling architecture srl16e_v of entity unisim.SRL16E [\SRL16E(0,15)\]
+Compiling architecture fdr_v of entity unisim.FDR [fdr_default]
+Compiling architecture imp of entity axi_iic_v2_1_12.SRL_FIFO [\SRL_FIFO(c_depth=4)\]
+Compiling architecture rtl of entity axi_iic_v2_1_12.dynamic_master [dynamic_master_default]
+Compiling architecture imp of entity axi_iic_v2_1_12.SRL_FIFO [\SRL_FIFO(c_data_bits=2,c_depth=...]
+Compiling architecture rtl of entity axi_iic_v2_1_12.iic [\iic(c_num_iic_regs=18,c_s_axi_a...]
+Compiling architecture rtl of entity axi_iic_v2_1_12.axi_iic [\axi_iic(c_family="zynq",c_s_axi...]
+Compiling architecture coraz7_axi_iic_0_0_arch of entity xil_defaultlib.Coraz7_axi_iic_0_0 [coraz7_axi_iic_0_0_default]
+Compiling module xpm.xpm_cdc_array_single(DEST_SYNC_F...
+Compiling architecture imp of entity axi_gpio_v2_0_38.GPIO_Core [\GPIO_Core(c_aw=9,c_gpio_width=8...]
+Compiling architecture imp of entity axi_gpio_v2_0_38.axi_gpio [\axi_gpio(c_family="zynq",c_gpio...]
+Compiling architecture pmodgpio_axi_gpio_0_0_arch of entity xil_defaultlib.PmodGPIO_axi_gpio_0_0 [pmodgpio_axi_gpio_0_0_default]
+Compiling module xil_defaultlib.pmod_concat(Top_Row_Interface="G...
+Compiling module xil_defaultlib.PmodGPIO_pmod_bridge_0_0
+Compiling module xlconcat_v2_1_7.xlconcat_v2_1_7_xlconcat(IN0_WID...
+Compiling module xil_defaultlib.PmodGPIO_xlconcat_0_0
+Compiling module xlslice_v1_0_5.xlslice_v1_0_5_xlslice(DIN_WIDTH...
+Compiling module xil_defaultlib.PmodGPIO_xlslice_0_0
+Compiling module xlslice_v1_0_5.xlslice_v1_0_5_xlslice(DIN_WIDTH...
+Compiling module xil_defaultlib.PmodGPIO_xlslice_0_1
+Compiling module xil_defaultlib.PmodGPIO_xlslice_0_2
+Compiling module xil_defaultlib.PmodGPIO_xlslice_t_0_0
+Compiling module xil_defaultlib.PmodGPIO
+Compiling module xil_defaultlib.Coraz7_PmodGPIO_0_0
+Compiling module xil_defaultlib.Coraz7_PmodGPIO_0_1
+Compiling module xpm.xpm_cdc_array_single(DEST_SYNC_F...
+Compiling architecture imp of entity axi_gpio_v2_0_38.GPIO_Core [\GPIO_Core(c_aw=9,c_gpio_width=6...]
+Compiling architecture imp of entity axi_gpio_v2_0_38.axi_gpio [\axi_gpio(c_family="zynq",c_gpio...]
+Compiling architecture coraz7_axi_gpio_0_0_arch of entity xil_defaultlib.Coraz7_axi_gpio_0_0 [coraz7_axi_gpio_0_0_default]
+Compiling module xil_defaultlib.PWM_AXI(NUM_PWM=4)
+Compiling module xil_defaultlib.PWM_v2_0(NUM_PWM=4)
+Compiling module xil_defaultlib.Coraz7_PWM_0_2
+Compiling module xil_defaultlib.Coraz7_PWM_0_1
+Compiling architecture implementation of entity interrupt_control_v3_2_0.interrupt_control [\interrupt_control(c_num_ce=16,c...]
+Compiling architecture imp of entity axi_lite_ipif_v3_1_0.pselect_f [\pselect_f(c_ab=5,c_aw=9,c_bar="...]
+Compiling architecture imp of entity axi_lite_ipif_v3_1_0.address_decoder [\address_decoder(c_bus_awidth=9,...]
+Compiling architecture imp of entity axi_lite_ipif_v3_1_0.slave_attachment [\slave_attachment(c_ard_addr_ran...]
+Compiling architecture imp of entity axi_lite_ipif_v3_1_0.axi_lite_ipif [\axi_lite_ipif(c_s_axi_addr_widt...]
+Compiling module xpm.xpm_cdc_array_single(DEST_SYNC_F...
+Compiling module xpm.xpm_cdc_array_single(DEST_SYNC_F...
+Compiling architecture imp of entity axi_gpio_v2_0_38.GPIO_Core [\GPIO_Core(c_aw=9,c_gpio_width=4...]
+Compiling architecture imp of entity axi_gpio_v2_0_38.axi_gpio [\axi_gpio(c_family="zynq",c_gpio...]
+Compiling architecture coraz7_axi_gpio_0_2_arch of entity xil_defaultlib.Coraz7_axi_gpio_0_2 [coraz7_axi_gpio_0_2_default]
+Compiling architecture imp of entity axi_lite_ipif_v3_1_0.pselect_f [\pselect_f(c_ab=1,c_aw=7,c_bar="...]
+Compiling architecture imp of entity axi_lite_ipif_v3_1_0.pselect_f [\pselect_f(c_ab=2,c_aw=7,c_bar="...]
+Compiling architecture imp of entity axi_lite_ipif_v3_1_0.pselect_f [\pselect_f(c_ab=3,c_aw=3,c_bar="...]
+Compiling architecture imp of entity axi_lite_ipif_v3_1_0.pselect_f [\pselect_f(c_ab=3,c_aw=3,c_bar="...]
+Compiling architecture imp of entity axi_lite_ipif_v3_1_0.pselect_f [\pselect_f(c_ab=3,c_aw=3,c_bar="...]
+Compiling architecture imp of entity axi_lite_ipif_v3_1_0.pselect_f [\pselect_f(c_ab=3,c_aw=3,c_bar="...]
+Compiling architecture imp of entity axi_lite_ipif_v3_1_0.pselect_f [\pselect_f(c_ab=3,c_aw=3,c_bar="...]
+Compiling architecture imp of entity axi_lite_ipif_v3_1_0.pselect_f [\pselect_f(c_ab=3,c_aw=3,c_bar="...]
+Compiling architecture imp of entity axi_lite_ipif_v3_1_0.pselect_f [\pselect_f(c_ab=3,c_aw=3,c_bar="...]
+Compiling architecture imp of entity axi_lite_ipif_v3_1_0.pselect_f [\pselect_f(c_ab=3,c_aw=3,c_bar="...]
+Compiling architecture imp of entity axi_lite_ipif_v3_1_0.pselect_f [\pselect_f(c_ab=2,c_aw=7,c_bar="...]
+Compiling architecture imp of entity axi_lite_ipif_v3_1_0.address_decoder [\address_decoder(c_bus_awidth=7,...]
+Compiling architecture imp of entity axi_lite_ipif_v3_1_0.slave_attachment [\slave_attachment(c_ard_addr_ran...]
+Compiling architecture imp of entity axi_lite_ipif_v3_1_0.axi_lite_ipif [\axi_lite_ipif(c_s_axi_addr_widt...]
+Compiling architecture fdre_v of entity unisim.FDRE [\FDRE(init='1')\]
+Compiling architecture fdr_v of entity unisim.FDR [\FDR(init='1')\]
+Compiling architecture imp of entity axi_quad_spi_v3_2_36.cross_clk_sync_fifo_1 [\cross_clk_sync_fifo_1(c_family=...]
+Compiling module xpm.xpm_cdc_sync_rst(DEST_SYNC_FF=2,...
+Compiling module xpm.xpm_fifo_rst(COMMON_CLOCK=0)
+Compiling module xpm.xpm_fifo_reg_bit
+Compiling module xpm.xpm_counter_updn(COUNTER_WIDTH=5...
+Compiling module xpm.xpm_counter_updn
+Compiling module xpm.xpm_memory_base(MEMORY_TYPE=1,ME...
+Compiling module xpm.xpm_cdc_gray(DEST_SYNC_FF=2,INIT...
+Compiling module xpm.xpm_fifo_reg_vec
+Compiling module xpm.xpm_cdc_gray(INIT_SYNC_FF=1,WIDT...
+Compiling module xpm.xpm_fifo_reg_vec(REG_WIDTH=5)
+Compiling module xpm.xpm_cdc_gray(DEST_SYNC_FF=2,INIT...
+Compiling module xpm.xpm_counter_updn(COUNTER_WIDTH=2...
+Compiling module xpm.xpm_fifo_base(COMMON_CLOCK=0,FIF...
+Compiling module xpm.xpm_fifo_async(FIFO_MEMORY_TYPE=...
+Compiling module xpm.xpm_cdc_single(DEST_SYNC_FF=2,IN...
+Compiling architecture imp of entity axi_quad_spi_v3_2_36.counter_f [\counter_f(c_num_bits=4)(1,8)\]
+Compiling module xpm.xpm_fifo_base(COMMON_CLOCK=0,FIF...
+Compiling module xpm.xpm_fifo_async(FIFO_MEMORY_TYPE=...
+Compiling architecture imp of entity axi_quad_spi_v3_2_36.qspi_fifo_ifmodule [\qspi_fifo_ifmodule(c_num_transf...]
+Compiling architecture imp of entity axi_quad_spi_v3_2_36.qspi_occupancy_reg [\qspi_occupancy_reg(c_occupancy_...]
+Compiling architecture fd_v of entity unisim.FD [\FD(init='1')\]
+Compiling architecture imp of entity axi_quad_spi_v3_2_36.qspi_mode_0_module [\qspi_mode_0_module(c_sck_ratio=...]
+Compiling architecture imp of entity axi_quad_spi_v3_2_36.qspi_status_slave_sel_reg [\qspi_status_slave_sel_reg(c_spi...]
+Compiling architecture imp of entity axi_quad_spi_v3_2_36.reset_sync_module [reset_sync_module_default]
+Compiling architecture imp of entity axi_quad_spi_v3_2_36.qspi_cntrl_reg [\qspi_cntrl_reg(c_s_axi_data_wid...]
+Compiling architecture implementation of entity axi_quad_spi_v3_2_36.soft_reset [\soft_reset(c_reset_width=16)\]
+Compiling architecture implementation of entity interrupt_control_v3_2_0.interrupt_control [\interrupt_control(c_num_ce=16,c...]
+Compiling architecture imp of entity axi_quad_spi_v3_2_36.qspi_core_interface [\qspi_core_interface(c_family="z...]
+Compiling architecture fd_v of entity unisim.FD [fd_default]
+Compiling architecture imp of entity axi_quad_spi_v3_2_36.axi_quad_spi_top [\axi_quad_spi_top(c_family="zynq...]
+Compiling architecture imp of entity axi_quad_spi_v3_2_36.axi_quad_spi [\axi_quad_spi(c_family="zynq",c_...]
+Compiling architecture coraz7_axi_quad_spi_0_1_arch of entity xil_defaultlib.Coraz7_axi_quad_spi_0_1 [coraz7_axi_quad_spi_0_1_default]
+Compiling architecture imp of entity axi_quad_spi_v3_2_36.cross_clk_sync_fifo_1 [\cross_clk_sync_fifo_1(c_family=...]
+Compiling architecture imp of entity axi_quad_spi_v3_2_36.qspi_mode_0_module [\qspi_mode_0_module(c_sck_ratio=...]
+Compiling architecture imp of entity axi_quad_spi_v3_2_36.qspi_status_slave_sel_reg [\qspi_status_slave_sel_reg(c_spi...]
+Compiling architecture imp of entity axi_quad_spi_v3_2_36.qspi_core_interface [\qspi_core_interface(c_family="z...]
+Compiling architecture imp of entity axi_quad_spi_v3_2_36.axi_quad_spi_top [\axi_quad_spi_top(c_family="zynq...]
+Compiling architecture imp of entity axi_quad_spi_v3_2_36.axi_quad_spi [\axi_quad_spi(c_family="zynq",c_...]
+Compiling architecture coraz7_axi_quad_spi_0_0_arch of entity xil_defaultlib.Coraz7_axi_quad_spi_0_0 [coraz7_axi_quad_spi_0_0_default]
+Compiling module xilinx_vip.axi_vip_axi4pc(WDATA_WIDTH=32,RD...
+Compiling module xilinx_vip.cb
+Compiling module xilinx_vip.axi_vip_if_default
+Compiling module axi_vip_v1_1_23.axi_vip_v1_1_23_top_default
+Compiling module xil_defaultlib.Coraz7_axi_vip_0_0
+Compiling architecture srl16e_v of entity unisim.SRL16E [\SRL16E(init="1111111111111111")...]
+Compiling architecture srl16_v of entity unisim.SRL16 [\SRL16(init="1111111111111111")(...]
+Compiling architecture imp of entity proc_sys_reset_v5_0_17.lpf [\lpf(c_ext_rst_width=4,c_aux_rst...]
+Compiling architecture imp of entity proc_sys_reset_v5_0_17.upcnt_n [\upcnt_n(c_size=6)\]
+Compiling architecture imp of entity proc_sys_reset_v5_0_17.sequence_psr [sequence_psr_default]
+Compiling architecture imp of entity proc_sys_reset_v5_0_17.proc_sys_reset [\proc_sys_reset(c_family="zynq",...]
+Compiling architecture coraz7_proc_sys_reset_0_0_arch of entity xil_defaultlib.Coraz7_proc_sys_reset_0_0 [coraz7_proc_sys_reset_0_0_defaul...]
+Compiling module processing_system7_vip_v1_0_25.processing_system7_vip_v1_0_25_g...
+Compiling module processing_system7_vip_v1_0_25.processing_system7_vip_v1_0_25_g...
+Compiling module processing_system7_vip_v1_0_25.processing_system7_vip_v1_0_25_a...
+Compiling module processing_system7_vip_v1_0_25.processing_system7_vip_v1_0_25_a...
+Compiling module processing_system7_vip_v1_0_25.processing_system7_vip_v1_0_25_f...
+Compiling module processing_system7_vip_v1_0_25.processing_system7_vip_v1_0_25_a...
+Compiling module processing_system7_vip_v1_0_25.processing_system7_vip_v1_0_25_a...
+Compiling module processing_system7_vip_v1_0_25.processing_system7_vip_v1_0_25_a...
+Compiling module processing_system7_vip_v1_0_25.processing_system7_vip_v1_0_25_a...
+Compiling module processing_system7_vip_v1_0_25.processing_system7_vip_v1_0_25_s...
+Compiling module processing_system7_vip_v1_0_25.processing_system7_vip_v1_0_25_i...
+Compiling module processing_system7_vip_v1_0_25.processing_system7_vip_v1_0_25_s...
+Compiling module processing_system7_vip_v1_0_25.processing_system7_vip_v1_0_25_d...
+Compiling module processing_system7_vip_v1_0_25.processing_system7_vip_v1_0_25_o...
+Compiling module processing_system7_vip_v1_0_25.processing_system7_vip_v1_0_25_o...
+Compiling module processing_system7_vip_v1_0_25.processing_system7_vip_v1_0_25_r...
+Compiling module processing_system7_vip_v1_0_25.processing_system7_vip_v1_0_25_r...
+Compiling module xilinx_vip.axi_vip_axi4pc(WDATA_WIDTH=32,RD...
+Compiling module xilinx_vip.cb
+Compiling module xilinx_vip.axi_vip_if(C_AXI_PROTOCOL=1,C_AX...
+Compiling module axi_vip_v1_1_23.axi_vip_v1_1_23_top(C_AXI_PROTOC...
+Compiling module processing_system7_vip_v1_0_25.processing_system7_vip_v1_0_25_a...
+Compiling module processing_system7_vip_v1_0_25.processing_system7_vip_v1_0_25_a...
+Compiling module xilinx_vip.axi_vip_axi4pc(WDATA_WIDTH=32,RD...
+Compiling module xilinx_vip.cb
+Compiling module xilinx_vip.axi_vip_if(C_AXI_PROTOCOL=1,C_AX...
+Compiling module axi_vip_v1_1_23.axi_vip_v1_1_23_top(C_AXI_PROTOC...
+WARNING: [VRFC 10-3705] select index 64 into 'wrp_strb' is out of bounds [/wrk/ci/prod/2026.1/sw/continuous/3336/output/customer/vivado/data/ip/xilinx/processing_system7_vip_v1_0/hdl/processing_system7_vip_v1_0_vl_rfs.sv:6134]
+Compiling module processing_system7_vip_v1_0_25.processing_system7_vip_v1_0_25_a...
+Compiling module processing_system7_vip_v1_0_25.processing_system7_vip_v1_0_25_a...
+Compiling module xilinx_vip.axi_vip_axi4pc(PROTOCOL=1,RID_WI...
+Compiling module xilinx_vip.cb
+Compiling module xilinx_vip.axi_vip_if(C_AXI_PROTOCOL=1,C_AX...
+Compiling module axi_vip_v1_1_23.axi_vip_v1_1_23_top(C_AXI_PROTOC...
+Compiling module processing_system7_vip_v1_0_25.processing_system7_vip_v1_0_25_i...
+WARNING: [VRFC 10-3705] select index 128 into 'wrp_strb' is out of bounds [/wrk/ci/prod/2026.1/sw/continuous/3336/output/customer/vivado/data/ip/xilinx/processing_system7_vip_v1_0/hdl/processing_system7_vip_v1_0_vl_rfs.sv:10898]
+Compiling module processing_system7_vip_v1_0_25.processing_system7_vip_v1_0_25_a...
+Compiling module processing_system7_vip_v1_0_25.processing_system7_vip_v1_0_25_a...
+Compiling module processing_system7_vip_v1_0_25.processing_system7_vip_v1_0_25_a...
+Compiling module processing_system7_vip_v1_0_25.processing_system7_vip_v1_0_25_a...
+Compiling module xilinx_vip.axi_vip_axi4pc(PROTOCOL=1,RID_WI...
+Compiling module xilinx_vip.cb
+Compiling module xilinx_vip.axi_vip_if(C_AXI_PROTOCOL=1,C_AX...
+Compiling module axi_vip_v1_1_23.axi_vip_v1_1_23_top(C_AXI_PROTOC...
+WARNING: [VRFC 10-3705] select index 128 into 'wrp_strb' is out of bounds [/wrk/ci/prod/2026.1/sw/continuous/3336/output/customer/vivado/data/ip/xilinx/processing_system7_vip_v1_0/hdl/processing_system7_vip_v1_0_vl_rfs.sv:7772]
+WARNING: [VRFC 10-3705] select index 4 into 'wr_fifo_rd_ptr' is out of bounds [/wrk/ci/prod/2026.1/sw/continuous/3336/output/customer/vivado/data/ip/xilinx/processing_system7_vip_v1_0/hdl/processing_system7_vip_v1_0_vl_rfs.sv:7985]
+WARNING: [VRFC 10-3705] select index 4 into 'ar_cnt' is out of bounds [/wrk/ci/prod/2026.1/sw/continuous/3336/output/customer/vivado/data/ip/xilinx/processing_system7_vip_v1_0/hdl/processing_system7_vip_v1_0_vl_rfs.sv:8124]
+WARNING: [VRFC 10-3705] select index 4 into 'wr_rresp_cnt' is out of bounds [/wrk/ci/prod/2026.1/sw/continuous/3336/output/customer/vivado/data/ip/xilinx/processing_system7_vip_v1_0/hdl/processing_system7_vip_v1_0_vl_rfs.sv:8221]
+WARNING: [VRFC 10-3705] select index 4 into 'rd_fifo_wr_ptr' is out of bounds [/wrk/ci/prod/2026.1/sw/continuous/3336/output/customer/vivado/data/ip/xilinx/processing_system7_vip_v1_0/hdl/processing_system7_vip_v1_0_vl_rfs.sv:8240]
+WARNING: [VRFC 10-3705] select index 4 into 'rd_cnt' is out of bounds [/wrk/ci/prod/2026.1/sw/continuous/3336/output/customer/vivado/data/ip/xilinx/processing_system7_vip_v1_0/hdl/processing_system7_vip_v1_0_vl_rfs.sv:8381]
+WARNING: [VRFC 10-3705] select index 4 into 'rresp_time_cnt' is out of bounds [/wrk/ci/prod/2026.1/sw/continuous/3336/output/customer/vivado/data/ip/xilinx/processing_system7_vip_v1_0/hdl/processing_system7_vip_v1_0_vl_rfs.sv:8386]
+WARNING: [VRFC 10-3705] select index 4 into 'rd_fifo_rd_ptr' is out of bounds [/wrk/ci/prod/2026.1/sw/continuous/3336/output/customer/vivado/data/ip/xilinx/processing_system7_vip_v1_0/hdl/processing_system7_vip_v1_0_vl_rfs.sv:8391]
+Compiling module processing_system7_vip_v1_0_25.processing_system7_vip_v1_0_25_a...
+Compiling module processing_system7_vip_v1_0_25.processing_system7_vip_v1_0_25(C...
+Compiling module xil_defaultlib.Coraz7_processing_system7_0_0
+Compiling architecture imp of entity proc_sys_reset_v5_0_17.lpf [\lpf(c_ext_rst_width=4,c_aux_rst...]
+Compiling architecture imp of entity proc_sys_reset_v5_0_17.proc_sys_reset [\proc_sys_reset(c_family="zynq",...]
+Compiling architecture bd_a985_psr_aclk_0_arch of entity xil_defaultlib.bd_a985_psr_aclk_0 [bd_a985_psr_aclk_0_default]
+Compiling module xil_defaultlib.clk_map_imp_1I19PSR
+Compiling module xpm.xpm_cdc_async_rst(DEST_SYNC_FF=3...
+Compiling module xil_defaultlib.bd_a985_m00e_0
+Compiling module xil_defaultlib.m00_exit_pipeline_imp_G3YYV4
+Compiling module xil_defaultlib.bd_a985_m00arn_0
+Compiling module xil_defaultlib.bd_a985_m00awn_0
+Compiling module xil_defaultlib.bd_a985_m00bn_0
+Compiling module xil_defaultlib.bd_a985_m00rn_0
+Compiling module xil_defaultlib.bd_a985_m00wn_0
+Compiling module xil_defaultlib.m00_nodes_imp_TG9J58
+Compiling module xil_defaultlib.bd_a985_m00s2a_0
+Compiling module xil_defaultlib.bd_a985_m01e_0
+Compiling module xil_defaultlib.m01_exit_pipeline_imp_CJOZI8
+Compiling module xil_defaultlib.bd_a985_m01arn_0
+Compiling module xil_defaultlib.bd_a985_m01awn_0
+Compiling module xil_defaultlib.bd_a985_m01bn_0
+Compiling module xil_defaultlib.bd_a985_m01rn_0
+Compiling module xil_defaultlib.bd_a985_m01wn_0
+Compiling module xil_defaultlib.m01_nodes_imp_1WKVH3U
+Compiling module xil_defaultlib.bd_a985_m01s2a_0
+Compiling module xil_defaultlib.bd_a985_m02e_0
+Compiling module xil_defaultlib.m02_exit_pipeline_imp_5MAU80
+Compiling module xil_defaultlib.bd_a985_m02arn_0
+Compiling module xil_defaultlib.bd_a985_m02awn_0
+Compiling module xil_defaultlib.bd_a985_m02bn_0
+Compiling module xil_defaultlib.bd_a985_m02rn_0
+Compiling module xil_defaultlib.bd_a985_m02wn_0
+Compiling module xil_defaultlib.m02_nodes_imp_12NDU9T
+Compiling module xil_defaultlib.bd_a985_m02s2a_0
+Compiling module xil_defaultlib.bd_a985_m03e_0
+Compiling module xil_defaultlib.m03_exit_pipeline_imp_Y1RUO
+Compiling module xil_defaultlib.bd_a985_m03arn_0
+Compiling module xil_defaultlib.bd_a985_m03awn_0
+Compiling module xil_defaultlib.bd_a985_m03bn_0
+Compiling module xil_defaultlib.bd_a985_m03rn_0
+Compiling module xil_defaultlib.bd_a985_m03wn_0
+Compiling module xil_defaultlib.m03_nodes_imp_66EZG7
+Compiling module xil_defaultlib.bd_a985_m03s2a_0
+Compiling module xil_defaultlib.bd_a985_m04e_0
+Compiling module xil_defaultlib.m04_exit_pipeline_imp_SHS268
+Compiling module xil_defaultlib.bd_a985_m04arn_0
+Compiling module xil_defaultlib.bd_a985_m04awn_0
+Compiling module xil_defaultlib.bd_a985_m04bn_0
+Compiling module xil_defaultlib.bd_a985_m04rn_0
+Compiling module xil_defaultlib.bd_a985_m04wn_0
+Compiling module xil_defaultlib.m04_nodes_imp_W22ZHZ
+Compiling module xil_defaultlib.bd_a985_m04s2a_0
+Compiling module xil_defaultlib.bd_a985_m05e_0
+Compiling module xil_defaultlib.m05_exit_pipeline_imp_VIQFNK
+Compiling module xil_defaultlib.bd_a985_m05arn_0
+Compiling module xil_defaultlib.bd_a985_m05awn_0
+Compiling module xil_defaultlib.bd_a985_m05bn_0
+Compiling module xil_defaultlib.bd_a985_m05rn_0
+Compiling module xil_defaultlib.bd_a985_m05wn_0
+Compiling module xil_defaultlib.m05_nodes_imp_1U6JLTT
+Compiling module xil_defaultlib.bd_a985_m05s2a_0
+Compiling module xil_defaultlib.bd_a985_m06e_0
+Compiling module xil_defaultlib.m06_exit_pipeline_imp_K7Z9MO
+Compiling module xil_defaultlib.bd_a985_m06arn_0
+Compiling module xil_defaultlib.bd_a985_m06awn_0
+Compiling module xil_defaultlib.bd_a985_m06bn_0
+Compiling module xil_defaultlib.bd_a985_m06rn_0
+Compiling module xil_defaultlib.bd_a985_m06wn_0
+Compiling module xil_defaultlib.m06_nodes_imp_14RDEOQ
+Compiling module xil_defaultlib.bd_a985_m06s2a_0
+Compiling module xil_defaultlib.bd_a985_m07e_0
+Compiling module xil_defaultlib.m07_exit_pipeline_imp_QKS280
+Compiling module xil_defaultlib.bd_a985_m07arn_0
+Compiling module xil_defaultlib.bd_a985_m07awn_0
+Compiling module xil_defaultlib.bd_a985_m07bn_0
+Compiling module xil_defaultlib.bd_a985_m07rn_0
+Compiling module xil_defaultlib.bd_a985_m07wn_0
+Compiling module xil_defaultlib.m07_nodes_imp_4EWVZG
+Compiling module xil_defaultlib.bd_a985_m07s2a_0
+Compiling module xil_defaultlib.bd_a985_m08e_0
+Compiling module xil_defaultlib.m08_exit_pipeline_imp_10FRNCW
+Compiling module xil_defaultlib.bd_a985_m08arn_0
+Compiling module xil_defaultlib.bd_a985_m08awn_0
+Compiling module xil_defaultlib.bd_a985_m08bn_0
+Compiling module xil_defaultlib.bd_a985_m08rn_0
+Compiling module xil_defaultlib.bd_a985_m08wn_0
+Compiling module xil_defaultlib.m08_nodes_imp_OTUO7U
+Compiling module xil_defaultlib.bd_a985_m08s2a_0
+Compiling module xil_defaultlib.bd_a985_m09e_0
+Compiling module xil_defaultlib.m09_exit_pipeline_imp_157539C
+Compiling module xil_defaultlib.bd_a985_m09arn_0
+Compiling module xil_defaultlib.bd_a985_m09awn_0
+Compiling module xil_defaultlib.bd_a985_m09bn_0
+Compiling module xil_defaultlib.bd_a985_m09rn_0
+Compiling module xil_defaultlib.bd_a985_m09wn_0
+Compiling module xil_defaultlib.m09_nodes_imp_1IIAR8S
+Compiling module xil_defaultlib.bd_a985_m09s2a_0
+Compiling module xil_defaultlib.bd_a985_s00a2s_0
+Compiling module xil_defaultlib.bd_a985_s00mmu_0
+Compiling module xil_defaultlib.bd_a985_s00sic_0
+Compiling module xil_defaultlib.bd_a985_s00tr_0
+Compiling module xil_defaultlib.s00_entry_pipeline_imp_1FE6803
+Compiling module xil_defaultlib.bd_a985_sarn_0
+Compiling module xil_defaultlib.bd_a985_sawn_0
+Compiling module xil_defaultlib.bd_a985_sbn_0
+Compiling module xil_defaultlib.bd_a985_srn_0
+Compiling module xil_defaultlib.bd_a985_swn_0
+Compiling module xil_defaultlib.s00_nodes_imp_1BV2V4P
+Compiling module xil_defaultlib.bd_a985_s01a2s_0
+Compiling module xil_defaultlib.bd_a985_s01mmu_0
+Compiling module xil_defaultlib.bd_a985_s01sic_0
+Compiling module xil_defaultlib.bd_a985_s01tr_0
+Compiling module xil_defaultlib.s01_entry_pipeline_imp_9II5LJ
+Compiling module xil_defaultlib.bd_a985_sarn_1
+Compiling module xil_defaultlib.bd_a985_sawn_1
+Compiling module xil_defaultlib.bd_a985_sbn_1
+Compiling module xil_defaultlib.bd_a985_srn_1
+Compiling module xil_defaultlib.bd_a985_swn_1
+Compiling module xil_defaultlib.s01_nodes_imp_DR1CHB
+Compiling module xil_defaultlib.bd_a985_arinsw_0
+Compiling module xil_defaultlib.bd_a985_aroutsw_0
+Compiling module xil_defaultlib.bd_a985_awinsw_0
+Compiling module xil_defaultlib.bd_a985_awoutsw_0
+Compiling module xil_defaultlib.bd_a985_binsw_0
+Compiling module xil_defaultlib.bd_a985_boutsw_0
+Compiling module xil_defaultlib.bd_a985_arni_0
+Compiling module xil_defaultlib.bd_a985_awni_0
+Compiling module xil_defaultlib.bd_a985_bni_0
+Compiling module xil_defaultlib.bd_a985_rni_0
+Compiling module xpm.xpm_memory_base(MEMORY_TYPE=1,ME...
+Compiling module xpm.xpm_memory_sdpram(MEMORY_SIZE=4,...
+Compiling module xil_defaultlib.bd_a985_wni_0
+Compiling module xil_defaultlib.i_nodes_imp_X5BG5
+Compiling module xil_defaultlib.bd_a985_rinsw_0
+Compiling module xil_defaultlib.bd_a985_routsw_0
+Compiling module xil_defaultlib.bd_a985_winsw_0
+Compiling module xil_defaultlib.bd_a985_woutsw_0
+Compiling module xil_defaultlib.switchboards_imp_1JCEKNH
+Compiling module xil_defaultlib.bd_a985
+Compiling module xil_defaultlib.Coraz7_smartconnect_0_0
+Compiling module xil_defaultlib.Coraz7
+Compiling module unisims_ver.IOBUF
+Compiling module xil_defaultlib.Coraz7_wrapper
+Compiling module xil_defaultlib.SPI_J7
+Compiling module xil_defaultlib.SPI_SHIELD
+Compiling module xil_defaultlib.I2C_TB
+Compiling module xil_defaultlib.PWM_TB
+Compiling module xil_defaultlib.GPIO_TB
+Compiling module xil_defaultlib.GPIO_Led
+Compiling module xil_defaultlib.GPIO_Btn
+Compiling module xil_defaultlib.GPIO_PMODS
+Compiling module xil_defaultlib.tb_Coraz7
+Compiling module xil_defaultlib.glbl
+Built simulation snapshot tb_Coraz7_behav

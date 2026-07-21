@@ -1,0 +1,3 @@
+C:/D12/MasterXSA/V1_2/zynq_fsbl/build/CMakeFiles/fsbl.elf.dir
+C:/D12/MasterXSA/V1_2/zynq_fsbl/build/CMakeFiles/edit_cache.dir
+C:/D12/MasterXSA/V1_2/zynq_fsbl/build/CMakeFiles/rebuild_cache.dir

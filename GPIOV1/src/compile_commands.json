@@ -1,0 +1,7 @@
+[
+{
+  "directory": "C:/D12/MasterXSA/GPIOV1/build",
+  "command": "C:\\Xilinx\\2025.1\\Vitis\\gnu\\aarch32\\nt\\gcc-arm-none-eabi\\bin\\arm-none-eabi-gcc.exe -isystem C:/D12/MasterXSA/V1_2/export/V1_2/sw/standalone_ps7_cortexa9_0/include -isystem C:/Xilinx/2025.1/gnu/aarch32/nt/gcc-arm-none-eabi/x86_64-oesdk-mingw32/usr/lib/arm-xilinx-eabi/gcc/arm-xilinx-eabi/13.3.0/include -isystem C:/Xilinx/2025.1/gnu/aarch32/nt/gcc-arm-none-eabi/x86_64-oesdk-mingw32/usr/lib/arm-xilinx-eabi/gcc/arm-xilinx-eabi/13.3.0/include-fixed -isystem C:/Xilinx/2025.1/Vitis/gnu/aarch32/nt/gcc-arm-none-eabi/aarch32-xilinx-eabi/usr/include  -DSDT -mcpu=cortex-a9 -mfpu=vfpv3 -mfloat-abi=hard  -MMD -MP -specs=C:/D12/MasterXSA/V1_2/export/V1_2/sw/standalone_ps7_cortexa9_0/Xilinx.spec -IC:/D12/MasterXSA/V1_2/export/V1_2/sw/standalone_ps7_cortexa9_0/include -Wall -Wextra      -O0  -g3     -U__clang__ -o CMakeFiles\\GPIOV1.elf.dir\\GPIOV1.c.obj -c C:\\D12\\MasterXSA\\GPIOV1\\src\\GPIOV1.c",
+  "file": "C:\\D12\\MasterXSA\\GPIOV1\\src\\GPIOV1.c"
+}
+]
